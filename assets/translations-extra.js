@@ -390,7 +390,7 @@
       {
         "selector": ".achievement-card p",
         "htmls": [
-          "<strong>Formateur et juge</strong> – Formation de plus de 2 000 professionnels de l'ingénierie et jugement de 65 équipes lors d'un hackathon de 48 heures au cours d'un programme de 6 semaines parrainé par le Pakistan Engineering Council.",
+          "<strong>Formateur, mentor et juge</strong> – J'ai évalué plus de 100 projets lors de la première édition. Lors de la troisième, j'ai été formateur et mentor : six semaines du Pakistan Engineering Council avec plus de 2 000 ingénieurs et un hackathon de 48 heures avec 65 équipes.",
           "<strong>Juge, organisateur et hôte</strong> – Dirigé les opérations d'un hackathon national d'innovation en IA, encadré des équipes et évalué des solutions sur plusieurs pistes. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Voir l'événement</a>.",
           "<strong>Formateur technique et modérateur</strong> – Animation d'un bootcamp DSA de 6 semaines pour plus de 50 étudiants, animation d'un cours Python de 4 semaines pour plus de 30 débutants et animation d'un atelier intensif sur l'IA générative.",
           "<strong>Conférencier technique</strong> – A organisé quatre sessions sur le début avec Kaggle et la progression vers le statut de Grand Maître pour plus de 200 passionnés de science des données.",
@@ -790,7 +790,7 @@
       {
         "selector": ".achievement-card p",
         "htmls": [
-          "<strong>Trainer und Juror</strong> – Schulung von mehr als 2.000 Ingenieuren und Beurteilung von 65 Teams in einem 48-stündigen Hackathon während eines 6-wöchigen Programms, das vom Pakistan Engineering Council gesponsert wurde.",
+          "<strong>Trainer, Mentor und Juror</strong> – Im ersten Jahrgang bewertete ich über 100 Projekte. Im dritten war ich Trainer und Mentor: sechs Wochen des Pakistan Engineering Council mit über 2.000 Ingenieuren und einem 48-stündigen Hackathon mit 65 Teams.",
           "<strong>Richter, Organisator und Gastgeber</strong> – Leitete den Betrieb eines nationalen KI-Innovations-Hackathons, betreute Teams und evaluierte Lösungen über mehrere Tracks hinweg. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Veranstaltung ansehen</a>.",
           "<strong>Technischer Trainer und Moderator</strong> – Moderierte ein 6-wöchiges DSA-Bootcamp für über 50 Studenten, leitete einen 4-wöchigen Python-Kurs für über 30 Anfänger und hielt einen intensiven Workshop zur generativen KI ab.",
           "<strong>Technischer Redner</strong> – hielt vier Sitzungen über den Beginn mit Kaggle und den Aufstieg zum Großmeisterstatus für mehr als 200 Data-Science-Enthusiasten.",
@@ -1190,7 +1190,7 @@
       {
         "selector": ".achievement-card p",
         "htmls": [
-          "<strong>Treinador e Juiz</strong> - Treinou mais de 2.000 profissionais de engenharia e julgou 65 equipes em um hackathon de 48 horas durante um programa de 6 semanas patrocinado pelo Pakistan Engineering Council.",
+          "<strong>Treinador, mentor e juiz</strong> - Avaliei mais de 100 projetos na primeira edição. Na terceira fui treinador e mentor: seis semanas do Pakistan Engineering Council com mais de 2.000 engenheiros e um hackathon de 48 horas com 65 equipes.",
           "<strong>Juiz, Organizador e Anfitrião</strong> - Liderou as operações de um hackathon nacional de inovação em IA, orientou equipes e avaliou soluções em diversas áreas. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Veja o evento</a>.",
           "<strong>Treinador técnico e moderador</strong> - Moderou um bootcamp de DSA de 6 semanas para mais de 50 alunos, ministrou um curso Python de 4 semanas para mais de 30 iniciantes e ministrou um workshop intensivo de IA generativa.",
           "<strong>Palestrante Técnico</strong> - Ministrou quatro sessões sobre como começar com Kaggle e progredir até o status de Grande Mestre para mais de 200 entusiastas da ciência de dados.",
@@ -1590,7 +1590,7 @@
       {
         "selector": ".achievement-card p",
         "htmls": [
-          "<strong>Formatore e giudice</strong>: ha formato oltre 2.000 professionisti dell'ingegneria e giudicato 65 team in un hackathon di 48 ore durante un programma di 6 settimane sponsorizzato da Pakistan Engineering Council.",
+          "<strong>Formatore, mentore e giudice</strong>: nella prima edizione ho valutato oltre 100 progetti. Nella terza sono stato formatore e mentore: sei settimane del Pakistan Engineering Council con oltre 2.000 ingegneri e un hackathon di 48 ore con 65 squadre.",
           "<strong>Giudice, organizzatore e presentatore</strong>: ha guidato le operazioni per un hackathon nazionale sull'innovazione dell'intelligenza artificiale, ha seguito team guidati e ha valutato soluzioni su più percorsi. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Visualizza l'evento</a>.",
           "<strong>Formatore tecnico e moderatore</strong>: ha moderato un bootcamp DSA di 6 settimane per oltre 50 studenti, ha condotto un corso Python di 4 settimane per oltre 30 principianti e ha tenuto un workshop intensivo sull'intelligenza artificiale generativa.",
           "<strong>Relatore tecnico</strong>: ha tenuto quattro sessioni sull'inizio con Kaggle e sul progresso verso lo stato di Grandmaster per oltre 200 appassionati di scienza dei dati.",
@@ -1990,7 +1990,7 @@
       {
         "selector": ".achievement-card p",
         "htmls": [
-          "<strong>Eğitmen ve Hakim</strong> - Pakistan Engineering Council sponsorluğundaki 6 haftalık bir program sırasında 48 saatlik bir hackathon'da 2.000'den fazla mühendislik profesyoneline eğitim verdi ve 65 takımı değerlendirdi.",
+          "<strong>Eğitmen, mentor ve jüri üyesi</strong> - İlk dönemde 100'den fazla projeyi değerlendirdim. Üçüncü dönemde eğitmen ve mentordum: Pakistan Engineering Council'in 2.000'den fazla mühendisle altı haftalık kursu ve 65 takımlı 48 saatlik bir hackathon.",
           "<strong>Jüri, Organizatör ve Sunucu</strong> - Ulusal bir yapay zeka inovasyon hackathonunun operasyonlarına liderlik etti, ekiplere danışmanlık yaptı ve çözümleri birden fazla kanalda değerlendirdi. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Etkinliği görüntüleyin</a>.",
           "<strong>Teknik Eğitmen ve Moderatör</strong> - 50'den fazla öğrenci için 6 haftalık bir DSA eğitim kampını yönetti, 30'dan fazla yeni başlayanlar için 4 haftalık bir Python kursu yönetti ve yoğun bir Üretken Yapay Zeka atölyesi düzenledi.",
           "<strong>Teknik Konuşmacı</strong> - 200'den fazla veri bilimi meraklısı için Kaggle ile başlayan ve Büyük Usta statüsüne doğru ilerleyen dört oturum gerçekleştirdi.",
@@ -2390,7 +2390,7 @@
       {
         "selector": ".achievement-card p",
         "htmls": [
-          "<strong>Pelatih & Juri</strong> - Melatih 2.000+ profesional teknik dan menilai 65 tim dalam hackathon 48 jam selama program 6 minggu yang disponsori oleh Pakistan Engineering Council.",
+          "<strong>Pelatih, mentor, dan juri</strong> - Menilai 100+ proyek pada angkatan pertama. Pada angkatan ketiga saya menjadi pelatih dan mentor: kursus enam minggu dari Pakistan Engineering Council dengan 2.000+ insinyur dan hackathon 48 jam yang diikuti 65 tim.",
           "<strong>Juri, Penyelenggara & Pembawa Acara</strong> - Memimpin operasional hackathon inovasi AI nasional, membimbing tim, dan mengevaluasi solusi di berbagai jalur. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Lihat acara</a>.",
           "<strong>Pelatih & Moderator Teknis</strong> - Memoderasi bootcamp DSA selama 6 minggu untuk 50+ siswa, memimpin kursus Python selama 4 minggu untuk 30+ pemula, dan menyelenggarakan lokakarya AI Generatif yang intensif.",
           "<strong>Pembicara Teknis</strong> - Menyampaikan empat sesi yang dimulai dengan Kaggle dan berlanjut ke status Grandmaster untuk 200+ penggemar ilmu data.",
@@ -2790,7 +2790,7 @@
       {
         "selector": ".achievement-card p",
         "htmls": [
-          "<strong>トレーナーと審査員</strong> - Pakistan Engineering Council が主催する 6 週間のプログラムで、2,000 人以上のエンジニアリング専門家をトレーニングし、48 時間のハッカソンで 65 チームを審査しました。",
+          "<strong>講師、メンター、審査員</strong> - 第 1 期では 100 件以上のプロジェクトを審査しました。第 3 期では講師とメンターを務めました。Pakistan Engineering Council の 6 週間のコースで、2,000 人以上のエンジニアと、65 チームによる 48 時間のハッカソンがありました。",
           "<strong>審査員、主催者、主催者</strong> - 全国規模の AI イノベーション ハカソンの運営を主導し、チームを指導し、複数のトラックにわたるソリューションを評価しました。 <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">イベントを表示</a>します。",
           "<strong>テクニカル トレーナーおよびモデレーター</strong> - 50 名以上の学生を対象とした 6 週間の DSA ブートキャンプの司会を務め、30 名以上の初心者を対象とした 4 週間の Python コースを指導し、集中的な生成 AI ワークショップを実施しました。",
           "<strong>テクニカル スピーカー</strong> - 200 人以上のデータ サイエンス愛好家を対象に、Kaggle から始めてグランドマスター ステータスに向けて進むための 4 つのセッションを実施しました。",
