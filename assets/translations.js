@@ -4,7 +4,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       {
         selector: ".text-block p",
         htmls: [
-          "Soy <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, científico de datos e ingeniero de IA centrado en crear sistemas prácticos de aprendizaje automático. <strong class=\"bio-milestone\">Con 19 años</strong>, me convertí en el Gran Maestro de Kaggle 3x más joven de Pakistán y el primero del país en Notebooks, Discussions y Datasets, y en junio de 2026 mis datasets alcanzaron el puesto <strong class=\"rank-one\">#1</strong> del mundo. Trabajo en toda la pila de IA, desde aprendizaje automático clásico y aprendizaje profundo hasta visión por computador, sistemas RAG, aplicaciones con LLM e IA agéntica. Actualmente trabajo a tiempo completo como científico de datos en BluWhale, una startup estadounidense, y he creado más de 100 proyectos de IA en salud, educación, tecnología legal, exploración espacial y productos de datos. He participado en más de 50 hackatones y competiciones, obtenido siete victorias internacionales y puestos de finalista, y acompaño a futuros científicos de datos mediante Topmate, talleres, seminarios web y programas comunitarios."
+          "Soy <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, científico de datos e ingeniero de IA centrado en crear sistemas prácticos de aprendizaje automático. <strong class=\"bio-milestone\">Con 19 años</strong>, me convertí en el Gran Maestro de Kaggle 3x más joven de Pakistán y el primero del país en Notebooks, Discussions y Datasets, y en junio de 2026 mis datasets alcanzaron el puesto <strong class=\"rank-one\">#1</strong> del mundo. Trabajo en toda la pila de IA, desde aprendizaje automático clásico y aprendizaje profundo hasta visión por computador, sistemas RAG, aplicaciones con LLM e IA agéntica. Actualmente trabajo a tiempo completo como científico de datos en Blu Whale Studios, una startup estadounidense, y he creado más de 100 proyectos de IA en salud, educación, tecnología legal, exploración espacial y productos de datos. He participado en más de 50 hackatones y competiciones, obtenido siete victorias internacionales y puestos de finalista, y acompaño a futuros científicos de datos mediante Topmate, talleres, seminarios web y programas comunitarios."
         ]
       },
       {
@@ -39,7 +39,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
     ],
     "/experience": [
       { selector: ".timeline-entry h2", texts: ["Científico de datos", "Ingeniero de IA/ML", "Ingeniero de IA"] },
-      { selector: ".entry-meta", texts: ["BluWhale | Tiempo completo", "reimagine.dev | Contrato", "Grinda.ai | Tiempo completo"] },
+      { selector: ".entry-meta", texts: ["Blu Whale Studios | Tiempo completo", "reimagine.dev | Contrato", "Grinda.ai | Tiempo completo"] },
       { selector: ".entry-dates", texts: ["Marzo de 2025 - Actualidad | EE. UU. (Remoto)", "Junio de 2025 - Diciembre de 2025 | Remoto", "Octubre de 2024 - Marzo de 2025 | Corea del Sur (Remoto)"] },
       {
         selector: ".timeline-entry li",
@@ -160,7 +160,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
   },
   ko: {
     "/about": [
-      { selector: ".text-block p", htmls: ["저는 실용적인 머신러닝 시스템을 만드는 데이터 과학자이자 AI 엔지니어 <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>입니다. <strong class=\"bio-milestone\">19세에</strong> 파키스탄 최연소이자 최초로 Notebooks, Discussions, Datasets 세 분야에서 Kaggle 그랜드마스터가 되었고, 2026년 6월에는 Datasets 부문 세계 <strong class=\"rank-one\">#1</strong> 순위에 올랐습니다. 고전적 머신러닝과 딥러닝부터 컴퓨터 비전, RAG 시스템, LLM 애플리케이션, 에이전틱 AI까지 전체 AI 스택을 다룹니다. 현재 미국 스타트업 BluWhale에서 데이터 과학자로 근무하며 의료, 교육, 법률 기술, 우주 탐사, 데이터 제품 분야에서 100개 이상의 AI 프로젝트를 만들었습니다. 50개 이상의 해커톤과 대회에 참가해 7회의 국제 우승과 결선 진출을 기록했으며, Topmate, 워크숍, 웨비나, 커뮤니티 프로그램을 통해 예비 데이터 과학자들을 멘토링하고 있습니다."] },
+      { selector: ".text-block p", htmls: ["저는 실용적인 머신러닝 시스템을 만드는 데이터 과학자이자 AI 엔지니어 <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>입니다. <strong class=\"bio-milestone\">19세에</strong> 파키스탄 최연소이자 최초로 Notebooks, Discussions, Datasets 세 분야에서 Kaggle 그랜드마스터가 되었고, 2026년 6월에는 Datasets 부문 세계 <strong class=\"rank-one\">#1</strong> 순위에 올랐습니다. 고전적 머신러닝과 딥러닝부터 컴퓨터 비전, RAG 시스템, LLM 애플리케이션, 에이전틱 AI까지 전체 AI 스택을 다룹니다. 현재 미국 스타트업 Blu Whale Studios에서 데이터 과학자로 근무하며 의료, 교육, 법률 기술, 우주 탐사, 데이터 제품 분야에서 100개 이상의 AI 프로젝트를 만들었습니다. 50개 이상의 해커톤과 대회에 참가해 7회의 국제 우승과 결선 진출을 기록했으며, Topmate, 워크숍, 웨비나, 커뮤니티 프로그램을 통해 예비 데이터 과학자들을 멘토링하고 있습니다."] },
       { selector: ".stat-item span", texts: ["Kaggle 그랜드마스터", "해커톤 우승", "Topmate 멘토", "AI 프로젝트", "멘토링 시간", "Kaggle Datasets, 2026년 6월"] },
       { selector: ".stat-item strong", texts: ["3x", "7x", "상위 0.1%", "100+", "500+", "#1"] }
     ],
@@ -172,7 +172,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
     ],
     "/experience": [
       { selector: ".timeline-entry h2", texts: ["데이터 과학자", "AI/ML 엔지니어", "AI 엔지니어"] },
-      { selector: ".entry-meta", texts: ["BluWhale | 정규직", "reimagine.dev | 계약직", "Grinda.ai | 정규직"] },
+      { selector: ".entry-meta", texts: ["Blu Whale Studios | 정규직", "reimagine.dev | 계약직", "Grinda.ai | 정규직"] },
       { selector: ".entry-dates", texts: ["2025년 3월 - 현재 | 미국 (원격)", "2025년 6월 - 2025년 12월 | 원격", "2024년 10월 - 2025년 3월 | 대한민국 (원격)"] },
       { selector: ".timeline-entry li", texts: ["비즈니스 인텔리전스를 위한 데이터 분석 솔루션을 구축하고 배포합니다.", "현대적인 웹 기술로 풀스택 애플리케이션을 개발합니다.", "예측 분석과 자동화를 위한 머신러닝 모델을 만듭니다.", "다기능 팀과 협력해 확장 가능한 솔루션을 제공합니다.", "애플리케이션 성능을 최적화하고 프로덕션 코드 품질을 유지합니다.", "웹 자동화와 지능형 지원을 위한 프로덕션 AI 시스템을 구축했습니다.", "사용자가 웹 콘텐츠를 탐색하고 상호작용하는 방식을 개선하는 AI 에이전트를 개발했습니다.", "제품 개발, 마케팅 캠페인, 사용자 확보 전략에 기여했습니다.", "대화형 에이전트와 리드 생성을 위한 AI 파이프라인을 개발하고 배포했습니다.", "FastAPI와 현대적인 프레임워크로 백엔드 머신러닝 서비스를 구축했습니다.", "고급 자연어 처리 워크플로를 위해 LangChain을 통합했습니다.", "프로덕션 환경을 위한 AI 모델 성능과 확장성을 최적화했습니다."] }
     ],

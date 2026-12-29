@@ -6,7 +6,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Je suis <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, un Data Scientist et un ingénieur en IA axé sur la création de systèmes d'apprentissage automatique pratiques. <strong class=\"bio-milestone\">À 19 ans</strong>, je suis devenu le plus jeune et le tout premier Grand Maître 3x Kaggle du Pakistan dans les domaines des cahiers, des discussions et des ensembles de données, et en juin 2026 mes jeux de données ont atteint le rang mondial <strong class=\"rank-one\">#1</strong>. Je travaille sur l'ensemble de la pile d'IA, de l'apprentissage automatique classique et de l'apprentissage profond à la vision par ordinateur, en passant par les systèmes RAG, les applications LLM et l'IA agentique. Je suis actuellement Data Scientist à temps plein chez BluWhale, une startup basée aux États-Unis, et j'ai construit plus de 100 projets d'IA dans les domaines de la santé, de l'éducation, de la technologie juridique, de l'exploration spatiale et des produits de données. J'ai participé à plus de 50 hackathons et compétitions, remporté sept victoires internationales et placements finalistes, et encadré des aspirants data scientists à travers Topmate, des ateliers, des webinaires et des programmes communautaires."
+          "Je suis <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, un Data Scientist et un ingénieur en IA axé sur la création de systèmes d'apprentissage automatique pratiques. <strong class=\"bio-milestone\">À 19 ans</strong>, je suis devenu le plus jeune et le tout premier Grand Maître 3x Kaggle du Pakistan dans les domaines des cahiers, des discussions et des ensembles de données, et en juin 2026 mes jeux de données ont atteint le rang mondial <strong class=\"rank-one\">#1</strong>. Je travaille sur l'ensemble de la pile d'IA, de l'apprentissage automatique classique et de l'apprentissage profond à la vision par ordinateur, en passant par les systèmes RAG, les applications LLM et l'IA agentique. Je suis actuellement Data Scientist à temps plein chez Blu Whale Studios, une startup basée aux États-Unis, et j'ai construit plus de 100 projets d'IA dans les domaines de la santé, de l'éducation, de la technologie juridique, de l'exploration spatiale et des produits de données. J'ai participé à plus de 50 hackathons et compétitions, remporté sept victoires internationales et placements finalistes, et encadré des aspirants data scientists à travers Topmate, des ateliers, des webinaires et des programmes communautaires."
         ]
       },
       {
@@ -78,7 +78,7 @@
       {
         "selector": ".entry-meta",
         "texts": [
-          "BluWhale | À temps plein",
+          "Blu Whale Studios | À temps plein",
           "reimagine.dev | Contracter",
           "Grinda.ai | À temps plein"
         ]
@@ -402,7 +402,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Ich bin <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, ein Datenwissenschaftler und KI-Ingenieur, der sich auf den Aufbau praktischer Systeme für maschinelles Lernen konzentriert. <strong class=\"bio-milestone\">Mit 19</strong> wurde ich Pakistans jüngster und erster 3x Kaggle-Großmeister in den Bereichen Notizbücher, Diskussionen und Datensätze, und im Juni 2026 erreichten meine Datensätze weltweit <strong class=\"rank-one\">Platz 1</strong>. Ich arbeite mit dem gesamten KI-Stack, vom klassischen maschinellen Lernen und Deep Learning bis hin zu Computer Vision, RAG-Systemen, LLM-Anwendungen und agentischer KI. Ich bin derzeit Vollzeit-Datenwissenschaftler bei BluWhale, einem in den USA ansässigen Startup, und habe über 100 KI-Projekte in den Bereichen Gesundheitswesen, Bildung, Rechtstechnologie, Weltraumforschung und Datenprodukte aufgebaut. Ich habe an über 50 Hackathons und Wettbewerben teilgenommen, sieben internationale Siege und Finalistenplatzierungen errungen und bin Mentor angehender Datenwissenschaftler durch Topmate, Workshops, Webinare und Community-Programme."
+          "Ich bin <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, ein Datenwissenschaftler und KI-Ingenieur, der sich auf den Aufbau praktischer Systeme für maschinelles Lernen konzentriert. <strong class=\"bio-milestone\">Mit 19</strong> wurde ich Pakistans jüngster und erster 3x Kaggle-Großmeister in den Bereichen Notizbücher, Diskussionen und Datensätze, und im Juni 2026 erreichten meine Datensätze weltweit <strong class=\"rank-one\">Platz 1</strong>. Ich arbeite mit dem gesamten KI-Stack, vom klassischen maschinellen Lernen und Deep Learning bis hin zu Computer Vision, RAG-Systemen, LLM-Anwendungen und agentischer KI. Ich bin derzeit Vollzeit-Datenwissenschaftler bei Blu Whale Studios, einem in den USA ansässigen Startup, und habe über 100 KI-Projekte in den Bereichen Gesundheitswesen, Bildung, Rechtstechnologie, Weltraumforschung und Datenprodukte aufgebaut. Ich habe an über 50 Hackathons und Wettbewerben teilgenommen, sieben internationale Siege und Finalistenplatzierungen errungen und bin Mentor angehender Datenwissenschaftler durch Topmate, Workshops, Webinare und Community-Programme."
         ]
       },
       {
@@ -474,7 +474,7 @@
       {
         "selector": ".entry-meta",
         "texts": [
-          "BluWhale | Vollzeit",
+          "Blu Whale Studios | Vollzeit",
           "reimagine.dev | Vertrag",
           "Grinda.ai | Vollzeit"
         ]
@@ -798,7 +798,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Sou <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, cientista de dados e engenheiro de IA focado na construção de sistemas práticos de aprendizado de máquina. <strong class=\"bio-milestone\">Aos 19</strong>, tornei-me o mais jovem e primeiro 3x Kaggle Grande Mestre do Paquistão em Notebooks, Discussões e Conjuntos de Dados, e em junho de 2026 meus conjuntos de dados chegaram ao <strong class=\"rank-one\">#1</strong> do mundo. Eu trabalho em toda a pilha de IA, desde aprendizado de máquina clássico e aprendizado profundo até visão computacional, sistemas RAG, aplicativos LLM e IA de agência. Atualmente sou cientista de dados em tempo integral na BluWhale, uma startup com sede nos EUA, e construí mais de 100 projetos de IA em saúde, educação, tecnologia jurídica, exploração espacial e produtos de dados. Competi em mais de 50 hackathons e competições, ganhei sete vitórias internacionais e colocações finalistas e orientei aspirantes a cientistas de dados por meio de Topmate, workshops, webinars e programas comunitários."
+          "Sou <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, cientista de dados e engenheiro de IA focado na construção de sistemas práticos de aprendizado de máquina. <strong class=\"bio-milestone\">Aos 19</strong>, tornei-me o mais jovem e primeiro 3x Kaggle Grande Mestre do Paquistão em Notebooks, Discussões e Conjuntos de Dados, e em junho de 2026 meus conjuntos de dados chegaram ao <strong class=\"rank-one\">#1</strong> do mundo. Eu trabalho em toda a pilha de IA, desde aprendizado de máquina clássico e aprendizado profundo até visão computacional, sistemas RAG, aplicativos LLM e IA de agência. Atualmente sou cientista de dados em tempo integral na Blu Whale Studios, uma startup com sede nos EUA, e construí mais de 100 projetos de IA em saúde, educação, tecnologia jurídica, exploração espacial e produtos de dados. Competi em mais de 50 hackathons e competições, ganhei sete vitórias internacionais e colocações finalistas e orientei aspirantes a cientistas de dados por meio de Topmate, workshops, webinars e programas comunitários."
         ]
       },
       {
@@ -870,7 +870,7 @@
       {
         "selector": ".entry-meta",
         "texts": [
-          "BluWhale | Tempo total",
+          "Blu Whale Studios | Tempo total",
           "reimagine.dev | Contrato",
           "Grinda.ai | Tempo total"
         ]
@@ -1194,7 +1194,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Sono <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, un data scientist e ingegnere AI specializzato nella creazione di sistemi pratici di machine learning. <strong class=\"bio-milestone\">A 19</strong>, sono diventato il più giovane e il primo 3x Kaggle Grandmaster in assoluto del Pakistan in taccuini, discussioni e set di dati, e a giugno 2026 i miei dataset hanno raggiunto il <strong class=\"rank-one\">n. 1</strong> al mondo. Lavoro sull'intero stack dell'intelligenza artificiale, dal machine learning classico e dal deep learning alla visione artificiale, ai sistemi RAG, alle applicazioni LLM e all'intelligenza artificiale degli agenti. Attualmente sono un Data Scientist a tempo pieno presso BluWhale, una startup con sede negli Stati Uniti, e ho realizzato oltre 100 progetti di intelligenza artificiale nei settori della sanità, dell'istruzione, della tecnologia legale, dell'esplorazione dello spazio e dei prodotti relativi ai dati. Ho partecipato a oltre 50 hackathon e competizioni, ottenuto sette vittorie internazionali e piazzamenti finalisti e ho fatto da mentore ad aspiranti data scientist attraverso Topmate, workshop, webinar e programmi della community."
+          "Sono <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, un data scientist e ingegnere AI specializzato nella creazione di sistemi pratici di machine learning. <strong class=\"bio-milestone\">A 19</strong>, sono diventato il più giovane e il primo 3x Kaggle Grandmaster in assoluto del Pakistan in taccuini, discussioni e set di dati, e a giugno 2026 i miei dataset hanno raggiunto il <strong class=\"rank-one\">n. 1</strong> al mondo. Lavoro sull'intero stack dell'intelligenza artificiale, dal machine learning classico e dal deep learning alla visione artificiale, ai sistemi RAG, alle applicazioni LLM e all'intelligenza artificiale degli agenti. Attualmente sono un Data Scientist a tempo pieno presso Blu Whale Studios, una startup con sede negli Stati Uniti, e ho realizzato oltre 100 progetti di intelligenza artificiale nei settori della sanità, dell'istruzione, della tecnologia legale, dell'esplorazione dello spazio e dei prodotti relativi ai dati. Ho partecipato a oltre 50 hackathon e competizioni, ottenuto sette vittorie internazionali e piazzamenti finalisti e ho fatto da mentore ad aspiranti data scientist attraverso Topmate, workshop, webinar e programmi della community."
         ]
       },
       {
@@ -1266,7 +1266,7 @@
       {
         "selector": ".entry-meta",
         "texts": [
-          "BluWhale | A tempo pieno",
+          "Blu Whale Studios | A tempo pieno",
           "reimagine.dev | Contrarre",
           "Grinda.ai | A tempo pieno"
         ]
@@ -1590,7 +1590,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Ben <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, pratik makine öğrenimi sistemleri oluşturmaya odaklanan bir Veri Bilimcisi ve Yapay Zeka Mühendisiyim. <strong class=\"bio-milestone\">19 yaşında</strong>, Not Defterleri, Tartışmalar ve Veri Kümelerinde Pakistan'ın en genç ve ilk 3x Kaggle Büyük Ustası oldum; Haziran 2026'da veri kümelerim dünyada <strong class=\"rank-one\">1.</strong> sıraya yükseldi. Klasik makine öğrenmesi ve derin öğrenmeden bilgisayar görüşüne, RAG sistemlerine, LLM uygulamalarına ve ajansal yapay zekaya kadar tüm yapay zeka yığınında çalışıyorum. Şu anda ABD merkezli bir girişim olan BluWhale'de tam zamanlı Veri Bilimcisiyim ve sağlık, eğitim, hukuk teknolojisi, uzay araştırmaları ve veri ürünleri alanlarında 100'den fazla yapay zeka projesi oluşturdum. 50'den fazla hackathon ve yarışmaya katıldım, yedi uluslararası galibiyet ve finalist yerleştirmesi kazandım ve Topmate, atölye çalışmaları, web seminerleri ve topluluk programları aracılığıyla gelecek vaat eden veri bilimcilerine mentorluk yaptım."
+          "Ben <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, pratik makine öğrenimi sistemleri oluşturmaya odaklanan bir Veri Bilimcisi ve Yapay Zeka Mühendisiyim. <strong class=\"bio-milestone\">19 yaşında</strong>, Not Defterleri, Tartışmalar ve Veri Kümelerinde Pakistan'ın en genç ve ilk 3x Kaggle Büyük Ustası oldum; Haziran 2026'da veri kümelerim dünyada <strong class=\"rank-one\">1.</strong> sıraya yükseldi. Klasik makine öğrenmesi ve derin öğrenmeden bilgisayar görüşüne, RAG sistemlerine, LLM uygulamalarına ve ajansal yapay zekaya kadar tüm yapay zeka yığınında çalışıyorum. Şu anda ABD merkezli bir girişim olan Blu Whale Studios'de tam zamanlı Veri Bilimcisiyim ve sağlık, eğitim, hukuk teknolojisi, uzay araştırmaları ve veri ürünleri alanlarında 100'den fazla yapay zeka projesi oluşturdum. 50'den fazla hackathon ve yarışmaya katıldım, yedi uluslararası galibiyet ve finalist yerleştirmesi kazandım ve Topmate, atölye çalışmaları, web seminerleri ve topluluk programları aracılığıyla gelecek vaat eden veri bilimcilerine mentorluk yaptım."
         ]
       },
       {
@@ -1662,7 +1662,7 @@
       {
         "selector": ".entry-meta",
         "texts": [
-          "BluWhale | Tam zamanlı",
+          "Blu Whale Studios | Tam zamanlı",
           "reimagine.dev | Sözleşme",
           "Grinda.ai | Tam zamanlı"
         ]
@@ -1986,7 +1986,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Saya <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, seorang Ilmuwan Data dan Insinyur AI yang berfokus pada pembuatan sistem pembelajaran mesin praktis. <strong class=\"bio-milestone\">Pada usia 19</strong>, saya menjadi Grandmaster 3x Kaggle termuda dan pertama di Pakistan dalam bidang Notebook, Diskusi, dan Kumpulan Data, dan pada Juni 2026 kumpulan data saya menempati peringkat <strong class=\"rank-one\">#1</strong> dunia. Saya bekerja di seluruh tumpukan AI, mulai dari pembelajaran mesin klasik dan pembelajaran mendalam hingga visi komputer, sistem RAG, aplikasi LLM, dan AI agen. Saat ini saya adalah Ilmuwan Data penuh waktu di BluWhale, sebuah startup yang berbasis di AS, dan telah membangun 100+ proyek AI di bidang perawatan kesehatan, pendidikan, teknologi hukum, eksplorasi ruang angkasa, dan produk data. Saya telah berkompetisi di lebih dari 50 hackathon dan kompetisi, meraih tujuh kemenangan internasional dan penempatan finalis, serta membimbing calon ilmuwan data melalui Topmate, lokakarya, webinar, dan program komunitas."
+          "Saya <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, seorang Ilmuwan Data dan Insinyur AI yang berfokus pada pembuatan sistem pembelajaran mesin praktis. <strong class=\"bio-milestone\">Pada usia 19</strong>, saya menjadi Grandmaster 3x Kaggle termuda dan pertama di Pakistan dalam bidang Notebook, Diskusi, dan Kumpulan Data, dan pada Juni 2026 kumpulan data saya menempati peringkat <strong class=\"rank-one\">#1</strong> dunia. Saya bekerja di seluruh tumpukan AI, mulai dari pembelajaran mesin klasik dan pembelajaran mendalam hingga visi komputer, sistem RAG, aplikasi LLM, dan AI agen. Saat ini saya adalah Ilmuwan Data penuh waktu di Blu Whale Studios, sebuah startup yang berbasis di AS, dan telah membangun 100+ proyek AI di bidang perawatan kesehatan, pendidikan, teknologi hukum, eksplorasi ruang angkasa, dan produk data. Saya telah berkompetisi di lebih dari 50 hackathon dan kompetisi, meraih tujuh kemenangan internasional dan penempatan finalis, serta membimbing calon ilmuwan data melalui Topmate, lokakarya, webinar, dan program komunitas."
         ]
       },
       {
@@ -2058,7 +2058,7 @@
       {
         "selector": ".entry-meta",
         "texts": [
-          "BluWhale | Penuh waktu",
+          "Blu Whale Studios | Penuh waktu",
           "reimagine.dev | Kontrak",
           "Grinda.ai | Penuh waktu"
         ]
@@ -2382,7 +2382,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "私は<strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong> で、実用的な機械学習システムの構築に重点を置いているデータ サイエンティスト兼 AI エンジニアです。私は<strong class=\"bio-milestone\">19 歳</strong>で、パキスタン最年少かつ史上初のノートブック、ディスカッション、データセットの 3x Kaggle グランドマスターとなり、2026 年 6 月にはデータセット部門で<strong class=\"rank-one\">世界第 1 位</strong>になりました。私は、古典的な機械学習や深層学習から、コンピューター ビジョン、RAG システム、LLM アプリケーション、エージェント AI に至るまで、AI スタック全体にわたって働いています。私は現在、米国を拠点とする新興企業 BluWhale でフルタイムのデータ サイエンティストを務めており、ヘルスケア、教育、法的技術、宇宙探査、データ製品にわたる 100 以上の AI プロジェクトを構築してきました。私は 50 回以上のハッカソンとコンペティションに参加し、7 回の国際的な優勝とファイナリストの地位を獲得し、Topmate、ワークショップ、ウェビナー、コミュニティ プログラムを通じて意欲的なデータ サイエンティストを指導してきました。"
+          "私は<strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong> で、実用的な機械学習システムの構築に重点を置いているデータ サイエンティスト兼 AI エンジニアです。私は<strong class=\"bio-milestone\">19 歳</strong>で、パキスタン最年少かつ史上初のノートブック、ディスカッション、データセットの 3x Kaggle グランドマスターとなり、2026 年 6 月にはデータセット部門で<strong class=\"rank-one\">世界第 1 位</strong>になりました。私は、古典的な機械学習や深層学習から、コンピューター ビジョン、RAG システム、LLM アプリケーション、エージェント AI に至るまで、AI スタック全体にわたって働いています。私は現在、米国を拠点とする新興企業 Blu Whale Studios でフルタイムのデータ サイエンティストを務めており、ヘルスケア、教育、法的技術、宇宙探査、データ製品にわたる 100 以上の AI プロジェクトを構築してきました。私は 50 回以上のハッカソンとコンペティションに参加し、7 回の国際的な優勝とファイナリストの地位を獲得し、Topmate、ワークショップ、ウェビナー、コミュニティ プログラムを通じて意欲的なデータ サイエンティストを指導してきました。"
         ]
       },
       {
@@ -2454,7 +2454,7 @@
       {
         "selector": ".entry-meta",
         "texts": [
-          "BluWhale |フルタイム",
+          "Blu Whale Studios |フルタイム",
           "reimagine.dev |契約",
           "Grinda.ai |フルタイム"
         ]
