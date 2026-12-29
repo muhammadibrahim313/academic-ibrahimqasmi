@@ -254,8 +254,8 @@
       {
         "selector": ".achievement-card p",
         "texts": [
-          "Classé 222e au monde et 2e au Pakistan dans le concours annuel de puzzles de programmation.",
-          "Avancé au premier tour de l'événement de programmation compétitif mondial de Meta.",
+          "Classé 22e au monde et 2e au Pakistan dans le concours annuel de puzzles de programmation.",
+          "J'ai atteint le deuxième tour en 2024 et le premier tour en 2025 du concours mondial de programmation de Meta.",
           "Classé 65e parmi plus de 500 équipes dans le cadre du Team BeTa Degree, résolvant des tâches avancées d'algorithme et d'optimisation.",
           "A obtenu la reconnaissance du niveau Bronze au sein de l'équipe BeTa Force lors du défi de programmation compétitif de Berkeley.",
           "A terminé toutes les épreuves et obtenu la certification du concours de résolution d'énigmes de Harvard."
@@ -654,8 +654,8 @@
       {
         "selector": ".achievement-card p",
         "texts": [
-          "Platz 222 weltweit und Platz 2 in Pakistan beim jährlichen Programmierrätsel-Wettbewerb.",
-          "Erreichen Sie die erste Runde bei Metas globalem Programmier-Wettbewerb.",
+          "Platz 22 weltweit und Platz 2 in Pakistan beim jährlichen Programmierrätsel-Wettbewerb.",
+          "Im weltweiten Programmierwettbewerb von Meta erreichte ich 2024 die zweite und 2025 die erste Runde.",
           "Platz 65 unter über 500 Teams als Teil des Team BeTa Degree, das anspruchsvolle Algorithmen- und Optimierungsaufgaben löst.",
           "Erlangte als Teil des Team BeTa Force bei Berkeleys kompetitivem Programmierwettbewerb die Bronze-Auszeichnung.",
           "Alle Runden abgeschlossen und die Zertifizierung im Harvard-Rätselwettbewerb erhalten."
@@ -1054,8 +1054,8 @@
       {
         "selector": ".achievement-card p",
         "texts": [
-          "Classificado em 222º lugar globalmente e em 2º lugar no Paquistão na competição anual de quebra-cabeças de programação.",
-          "Avançou para a primeira rodada do evento de programação competitiva global da Meta.",
+          "Classificado em 22º lugar globalmente e em 2º lugar no Paquistão na competição anual de quebra-cabeças de programação.",
+          "Cheguei à segunda rodada em 2024 e à primeira rodada em 2025 no concurso mundial de programação da Meta.",
           "Classificada em 65º lugar entre mais de 500 equipes como parte do Team BeTa Degree, resolvendo tarefas algorítmicas e de otimização avançadas.",
           "Ganhou o reconhecimento Bronze Tier como parte da Equipe BeTa Force no desafio competitivo de programação de Berkeley.",
           "Concluiu todas as rodadas e obteve a certificação na competição de resolução de quebra-cabeças de Harvard."
@@ -1454,8 +1454,8 @@
       {
         "selector": ".achievement-card p",
         "texts": [
-          "Classificato 222° a livello mondiale e 2° in Pakistan nella competizione annuale di puzzle di programmazione.",
-          "Avanzato al primo round dell'evento di programmazione competitiva globale di Meta.",
+          "Classificato 22° a livello mondiale e 2° in Pakistan nella competizione annuale di puzzle di programmazione.",
+          "Ho raggiunto il secondo turno nel 2024 e il primo turno nel 2025 nella gara mondiale di programmazione di Meta.",
           "Classificato al 65° posto su oltre 500 team nell'ambito del Team BeTa Degree, risolvendo compiti algoritmici e di ottimizzazione avanzati.",
           "Ha ottenuto il riconoscimento di livello Bronzo come parte del Team BeTa Force nella sfida di programmazione competitiva di Berkeley.",
           "Hai completato tutti i round e ottenuto la certificazione nella competizione di risoluzione di enigmi di Harvard."
@@ -1854,8 +1854,8 @@
       {
         "selector": ".achievement-card p",
         "texts": [
-          "Yıllık programlama bulmaca yarışmasında dünya çapında 222. ve Pakistan'da 2. sırada yer aldı.",
-          "Meta'nın küresel rekabetçi programlama etkinliğinde 1. Tur'a yükseldi.",
+          "Yıllık programlama bulmaca yarışmasında dünya çapında 22. ve Pakistan'da 2. sırada yer aldı.",
+          "Meta'nın dünya çapındaki programlama yarışmasında 2024'te 2. tura, 2025'te 1. tura yükseldim.",
           "Gelişmiş algoritmik ve optimizasyon görevlerini çözen Team BeTa Degree kapsamında 500'den fazla ekip arasında 65. sırada yer aldı.",
           "Berkeley'in rekabetçi programlama mücadelesinde BeTa Force Takımının bir parçası olarak Bronz Seviye takdiri kazandı.",
           "Harvard'ın bulmaca çözme yarışmasında tüm turları tamamladı ve sertifika kazandı."
@@ -2254,8 +2254,8 @@
       {
         "selector": ".achievement-card p",
         "texts": [
-          "Peringkat ke-222 secara global dan ke-2 di Pakistan dalam kompetisi teka-teki pemrograman tahunan.",
-          "Maju ke Putaran 1 dalam acara pemrograman kompetitif global Meta.",
+          "Peringkat ke-22 secara global dan ke-2 di Pakistan dalam kompetisi teka-teki pemrograman tahunan.",
+          "Mencapai Putaran 2 pada 2024 dan Putaran 1 pada 2025 dalam kontes pemrograman dunia dari Meta.",
           "Peringkat ke-65 di antara 500+ tim sebagai bagian dari Gelar Tim BeTa, menyelesaikan tugas-tugas algoritmik dan pengoptimalan tingkat lanjut.",
           "Mendapatkan pengakuan Tingkat Perunggu sebagai bagian dari Tim BeTa Force dalam tantangan pemrograman kompetitif Berkeley.",
           "Menyelesaikan semua putaran dan mendapatkan sertifikasi dalam kompetisi pemecahan teka-teki Harvard."
@@ -2654,8 +2654,8 @@
       {
         "selector": ".achievement-card p",
         "texts": [
-          "毎年恒例のプログラミング パズル コンテストで世界で 222 位、パキスタンで 2 位にランクされました。",
-          "Meta の世界的な競技プログラミング イベントでラウンド 1 に進出しました。",
+          "毎年恒例のプログラミング パズル コンテストで世界で 22 位、パキスタンで 2 位にランクされました。",
+          "Meta の世界的なプログラミング コンテストで、2024 年は第 2 ラウンド、2025 年は第 1 ラウンドに進出しました。",
           "Team BeTa Degree の一環として 500 以上のチーム中 65 位にランクされ、高度なアルゴリズムおよび最適化タスクを解決しました。",
           "バークレー校の競技プログラミング チャレンジで Team BeTa Force の一員としてブロンズ ティアの認定を獲得。",
           "すべてのラウンドを完了し、ハーバード大学の謎解きコンテストで認定を取得しました。"
