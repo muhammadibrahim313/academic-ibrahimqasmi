@@ -71,7 +71,6 @@
         "selector": ".timeline-entry h2",
         "texts": [
           "Scientifique des données",
-          "Ingénieur IA/ML",
           "Ingénieur IA"
         ]
       },
@@ -79,7 +78,6 @@
         "selector": ".entry-meta",
         "texts": [
           "Blu Whale Studios | À temps plein",
-          "reimagine.dev | Contracter",
           "Grinda.ai | À temps plein"
         ]
       },
@@ -87,7 +85,6 @@
         "selector": ".entry-dates",
         "texts": [
           "Mars 2025 - Présent | États-Unis (à distance)",
-          "Juin 2025 - décembre 2025 | Télécommande",
           "Octobre 2024 - mars 2025 | South Korea (à distance)"
         ]
       },
@@ -99,9 +96,6 @@
           "Créez des modèles d'apprentissage automatique pour l'analyse prédictive et l'automatisation.",
           "Collaborez avec des équipes interfonctionnelles pour fournir des solutions évolutives.",
           "Optimisez les performances des applications et maintenez la qualité du code de production.",
-          "Création de systèmes d'IA de production pour l'automatisation du Web et l'assistance intelligente.",
-          "Développement d'agents d'IA qui ont amélioré la façon dont les utilisateurs parcourent et interagissent avec le contenu Web.",
-          "Contribution au développement de produits, aux campagnes marketing et à la stratégie d'acquisition d'utilisateurs.",
           "Développement et déploiement de pipelines d'IA pour les agents conversationnels et la génération de leads.",
           "Création de services d'apprentissage automatique backend avec FastAPI et des frameworks modernes.",
           "LangChain intégré pour les flux de travail avancés de traitement du langage naturel.",
@@ -467,7 +461,6 @@
         "selector": ".timeline-entry h2",
         "texts": [
           "Datenwissenschaftler",
-          "KI/ML-Ingenieur",
           "KI-Ingenieur"
         ]
       },
@@ -475,7 +468,6 @@
         "selector": ".entry-meta",
         "texts": [
           "Blu Whale Studios | Vollzeit",
-          "reimagine.dev | Vertrag",
           "Grinda.ai | Vollzeit"
         ]
       },
@@ -483,7 +475,6 @@
         "selector": ".entry-dates",
         "texts": [
           "März 2025 – Heute | USA (Remote)",
-          "Juni 2025 – Dezember 2025 | Fernbedienung",
           "Oktober 2024 – März 2025 | South Korea (Remote)"
         ]
       },
@@ -495,9 +486,6 @@
           "Erstellen Sie Modelle für maschinelles Lernen für prädiktive Analysen und Automatisierung.",
           "Arbeiten Sie mit funktionsübergreifenden Teams zusammen, um skalierbare Lösungen bereitzustellen.",
           "Optimieren Sie die Anwendungsleistung und bewahren Sie die Qualität des Produktionscodes.",
-          "Entwickelte Produktions-KI-Systeme für Webautomatisierung und intelligente Unterstützung.",
-          "Entwickelte KI-Agenten, die die Art und Weise verbesserten, wie Benutzer Webinhalte durchsuchen und mit ihnen interagieren.",
-          "Beitrag zur Produktentwicklung, zu Marketingkampagnen und zur Strategie zur Benutzerakquise.",
           "Entwickelte und implementierte KI-Pipelines für Gesprächsagenten und Lead-Generierung.",
           "Entwickelte Backend-Dienste für maschinelles Lernen mit FastAPI und modernen Frameworks.",
           "Integriertes LangChain für erweiterte Workflows zur Verarbeitung natürlicher Sprache.",
@@ -863,7 +851,6 @@
         "selector": ".timeline-entry h2",
         "texts": [
           "Cientista de Dados",
-          "Engenheiro de IA/ML",
           "Engenheiro de IA"
         ]
       },
@@ -871,7 +858,6 @@
         "selector": ".entry-meta",
         "texts": [
           "Blu Whale Studios | Tempo total",
-          "reimagine.dev | Contrato",
           "Grinda.ai | Tempo total"
         ]
       },
@@ -879,7 +865,6 @@
         "selector": ".entry-dates",
         "texts": [
           "Março de 2025 - Presente | EUA (remoto)",
-          "Junho 2025 - Dezembro 2025 | Remoto",
           "Outubro 2024 - Março 2025 | South Korea (Remoto)"
         ]
       },
@@ -891,9 +876,6 @@
           "Crie modelos de machine learning para análise preditiva e automação.",
           "Colabore com equipes multifuncionais para fornecer soluções escalonáveis.",
           "Otimize o desempenho do aplicativo e mantenha a qualidade do código de produção.",
-          "Construímos sistemas de IA de produção para automação web e assistência inteligente.",
-          "Desenvolvi agentes de IA que melhoraram a forma como os usuários navegam e interagem com o conteúdo da web.",
-          "Contribuiu para o desenvolvimento de produtos, campanhas de marketing e estratégia de aquisição de usuários.",
           "Pipelines de IA desenvolvidos e implantados para agentes de conversação e geração de leads.",
           "Criei serviços de aprendizado de máquina de back-end com FastAPI e estruturas modernas.",
           "LangChain integrado para fluxos de trabalho avançados de processamento de linguagem natural.",
@@ -1259,7 +1241,6 @@
         "selector": ".timeline-entry h2",
         "texts": [
           "Scienziato dei dati",
-          "Ingegnere IA/ML",
           "Ingegnere dell'intelligenza artificiale"
         ]
       },
@@ -1267,7 +1248,6 @@
         "selector": ".entry-meta",
         "texts": [
           "Blu Whale Studios | A tempo pieno",
-          "reimagine.dev | Contrarre",
           "Grinda.ai | A tempo pieno"
         ]
       },
@@ -1275,7 +1255,6 @@
         "selector": ".entry-dates",
         "texts": [
           "Marzo 2025 - Presente | Stati Uniti (remoto)",
-          "Giugno 2025 - Dicembre 2025 | Remoto",
           "Ottobre 2024 - marzo 2025 | South Korea (Remoto)"
         ]
       },
@@ -1287,9 +1266,6 @@
           "Crea modelli di machine learning per l'analisi predittiva e l'automazione.",
           "Collabora con team interfunzionali per fornire soluzioni scalabili.",
           "Ottimizza le prestazioni delle applicazioni e mantieni la qualità del codice di produzione.",
-          "Costruito sistemi di intelligenza artificiale di produzione per l'automazione web e l'assistenza intelligente.",
-          "Agenti AI sviluppati che hanno migliorato il modo in cui gli utenti navigano e interagiscono con i contenuti web.",
-          "Contributo allo sviluppo del prodotto, alle campagne di marketing e alla strategia di acquisizione degli utenti.",
           "Pipeline di intelligenza artificiale sviluppate e implementate per agenti conversazionali e generazione di lead.",
           "Costruito servizi di machine learning backend con FastAPI e framework moderni.",
           "LangChain integrato per flussi di lavoro avanzati di elaborazione del linguaggio naturale.",
@@ -1655,7 +1631,6 @@
         "selector": ".timeline-entry h2",
         "texts": [
           "Veri Bilimcisi",
-          "AI/ML Mühendisi",
           "Yapay Zeka Mühendisi"
         ]
       },
@@ -1663,7 +1638,6 @@
         "selector": ".entry-meta",
         "texts": [
           "Blu Whale Studios | Tam zamanlı",
-          "reimagine.dev | Sözleşme",
           "Grinda.ai | Tam zamanlı"
         ]
       },
@@ -1671,7 +1645,6 @@
         "selector": ".entry-dates",
         "texts": [
           "Mart 2025 - Günümüz | ABD (Uzaktan)",
-          "Haziran 2025 - Aralık 2025 | Uzak",
           "Ekim 2024 - Mart 2025 | South Korea (Uzaktan)"
         ]
       },
@@ -1683,9 +1656,6 @@
           "Tahmine dayalı analitik ve otomasyon için makine öğrenimi modelleri oluşturun.",
           "Ölçeklenebilir çözümler sunmak için işlevler arası ekiplerle işbirliği yapın.",
           "Uygulama performansını optimize edin ve üretim kodu kalitesini koruyun.",
-          "Web otomasyonu ve akıllı yardım için üretim yapay zeka sistemleri oluşturuldu.",
-          "Kullanıcıların web içeriğine göz atma ve web içeriğiyle etkileşimde bulunma şeklini iyileştiren yapay zeka aracıları geliştirildi.",
-          "Ürün geliştirme, pazarlama kampanyaları ve kullanıcı edinme stratejisine katkıda bulundu.",
           "Konuşma aracıları ve olası müşteri yaratma için yapay zeka ardışık düzenleri geliştirildi ve dağıtıldı.",
           "FastAPI ve modern çerçevelerle arka uç makine öğrenimi hizmetleri oluşturuldu.",
           "Gelişmiş doğal dil işleme iş akışları için entegre LangChain.",
@@ -2051,7 +2021,6 @@
         "selector": ".timeline-entry h2",
         "texts": [
           "Ilmuwan Data",
-          "Insinyur AI/ML",
           "Insinyur AI"
         ]
       },
@@ -2059,7 +2028,6 @@
         "selector": ".entry-meta",
         "texts": [
           "Blu Whale Studios | Penuh waktu",
-          "reimagine.dev | Kontrak",
           "Grinda.ai | Penuh waktu"
         ]
       },
@@ -2067,7 +2035,6 @@
         "selector": ".entry-dates",
         "texts": [
           "Maret 2025 - Sekarang | AS (Terpencil)",
-          "Juni 2025 - Desember 2025 | Terpencil",
           "Oktober 2024 - Maret 2025 | South Korea (Jarak Jauh)"
         ]
       },
@@ -2079,9 +2046,6 @@
           "Buat model pembelajaran mesin untuk analisis prediktif dan otomatisasi.",
           "Berkolaborasi dengan tim lintas fungsi untuk memberikan solusi yang terukur.",
           "Mengoptimalkan kinerja aplikasi dan menjaga kualitas kode produksi.",
-          "Membangun sistem AI produksi untuk otomatisasi web dan bantuan cerdas.",
-          "Mengembangkan agen AI yang meningkatkan cara pengguna menelusuri dan berinteraksi dengan konten web.",
-          "Berkontribusi pada pengembangan produk, kampanye pemasaran, dan strategi akuisisi pengguna.",
           "Mengembangkan dan menerapkan saluran AI untuk agen percakapan dan perolehan prospek.",
           "Membangun layanan pembelajaran mesin backend dengan FastAPI dan kerangka kerja modern.",
           "LangChain terintegrasi untuk alur kerja pemrosesan bahasa alami tingkat lanjut.",
@@ -2447,7 +2411,6 @@
         "selector": ".timeline-entry h2",
         "texts": [
           "データサイエンティスト",
-          "AI/ML エンジニア",
           "AIエンジニア"
         ]
       },
@@ -2455,7 +2418,6 @@
         "selector": ".entry-meta",
         "texts": [
           "Blu Whale Studios |フルタイム",
-          "reimagine.dev |契約",
           "Grinda.ai |フルタイム"
         ]
       },
@@ -2463,7 +2425,6 @@
         "selector": ".entry-dates",
         "texts": [
           "2025 年 3 月 - 現在 |米国 (リモート)",
-          "2025 年 6 月 - 2025 年 12 月 |リモート",
           "2024 年 10 月 - 2025 年 3 月 | South Korea (リモート)"
         ]
       },
@@ -2475,9 +2436,6 @@
           "予測分析と自動化のための機械学習モデルを作成します。",
           "部門を超えたチームと協力して、スケーラブルなソリューションを提供します。",
           "アプリケーションのパフォーマンスを最適化し、実稼働コードの品質を維持します。",
-          "Web 自動化とインテリジェントな支援のための本番 AI システムを構築しました。",
-          "ユーザーが Web コンテンツを閲覧および操作する方法を改善する AI エージェントを開発しました。",
-          "製品開発、マーケティングキャンペーン、ユーザー獲得戦略に貢献。",
           "会話型エージェントとリード生成のための AI パイプラインを開発およびデプロイしました。",
           "FastAPI と最新のフレームワークを使用してバックエンド機械学習サービスを構築しました。",
           "高度な自然言語処理ワークフローのために統合された LangChain。",

@@ -38,9 +38,9 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       }
     ],
     "/experience": [
-      { selector: ".timeline-entry h2", texts: ["Científico de datos", "Ingeniero de IA/ML", "Ingeniero de IA"] },
-      { selector: ".entry-meta", texts: ["Blu Whale Studios | Tiempo completo", "reimagine.dev | Contrato", "Grinda.ai | Tiempo completo"] },
-      { selector: ".entry-dates", texts: ["Marzo de 2025 - Actualidad | EE. UU. (Remoto)", "Junio de 2025 - Diciembre de 2025 | Remoto", "Octubre de 2024 - Marzo de 2025 | Corea del Sur (Remoto)"] },
+      { selector: ".timeline-entry h2", texts: ["Científico de datos", "Ingeniero de IA"] },
+      { selector: ".entry-meta", texts: ["Blu Whale Studios | Tiempo completo", "Grinda.ai | Tiempo completo"] },
+      { selector: ".entry-dates", texts: ["Marzo de 2025 - Actualidad | EE. UU. (Remoto)", "Octubre de 2024 - Marzo de 2025 | Corea del Sur (Remoto)"] },
       {
         selector: ".timeline-entry li",
         texts: [
@@ -49,9 +49,6 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
           "Crear modelos de aprendizaje automático para análisis predictivo y automatización.",
           "Colaborar con equipos multidisciplinares para entregar soluciones escalables.",
           "Optimizar el rendimiento de las aplicaciones y mantener la calidad del código de producción.",
-          "Creé sistemas de IA en producción para automatización web y asistencia inteligente.",
-          "Desarrollé agentes de IA que mejoraron la forma en que los usuarios navegan e interactúan con contenido web.",
-          "Contribuí al desarrollo de producto, campañas de marketing y estrategia de adquisición de usuarios.",
           "Desarrollé y desplegué canalizaciones de IA para agentes conversacionales y generación de clientes potenciales.",
           "Construí servicios backend de aprendizaje automático con FastAPI y frameworks modernos.",
           "Integré LangChain para flujos avanzados de procesamiento del lenguaje natural.",
@@ -171,10 +168,10 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       { selector: ".entry-list li", texts: ["머신러닝과 딥러닝", "자료구조와 알고리즘", "데이터베이스 관리 시스템", "소프트웨어 공학 원칙", "컴퓨터 비전과 자연어 처리", "통계 분석과 데이터 마이닝"] }
     ],
     "/experience": [
-      { selector: ".timeline-entry h2", texts: ["데이터 과학자", "AI/ML 엔지니어", "AI 엔지니어"] },
-      { selector: ".entry-meta", texts: ["Blu Whale Studios | 정규직", "reimagine.dev | 계약직", "Grinda.ai | 정규직"] },
-      { selector: ".entry-dates", texts: ["2025년 3월 - 현재 | 미국 (원격)", "2025년 6월 - 2025년 12월 | 원격", "2024년 10월 - 2025년 3월 | 대한민국 (원격)"] },
-      { selector: ".timeline-entry li", texts: ["비즈니스 인텔리전스를 위한 데이터 분석 솔루션을 구축하고 배포합니다.", "현대적인 웹 기술로 풀스택 애플리케이션을 개발합니다.", "예측 분석과 자동화를 위한 머신러닝 모델을 만듭니다.", "다기능 팀과 협력해 확장 가능한 솔루션을 제공합니다.", "애플리케이션 성능을 최적화하고 프로덕션 코드 품질을 유지합니다.", "웹 자동화와 지능형 지원을 위한 프로덕션 AI 시스템을 구축했습니다.", "사용자가 웹 콘텐츠를 탐색하고 상호작용하는 방식을 개선하는 AI 에이전트를 개발했습니다.", "제품 개발, 마케팅 캠페인, 사용자 확보 전략에 기여했습니다.", "대화형 에이전트와 리드 생성을 위한 AI 파이프라인을 개발하고 배포했습니다.", "FastAPI와 현대적인 프레임워크로 백엔드 머신러닝 서비스를 구축했습니다.", "고급 자연어 처리 워크플로를 위해 LangChain을 통합했습니다.", "프로덕션 환경을 위한 AI 모델 성능과 확장성을 최적화했습니다."] }
+      { selector: ".timeline-entry h2", texts: ["데이터 과학자", "AI 엔지니어"] },
+      { selector: ".entry-meta", texts: ["Blu Whale Studios | 정규직", "Grinda.ai | 정규직"] },
+      { selector: ".entry-dates", texts: ["2025년 3월 - 현재 | 미국 (원격)", "2024년 10월 - 2025년 3월 | 대한민국 (원격)"] },
+      { selector: ".timeline-entry li", texts: ["비즈니스 인텔리전스를 위한 데이터 분석 솔루션을 구축하고 배포합니다.", "현대적인 웹 기술로 풀스택 애플리케이션을 개발합니다.", "예측 분석과 자동화를 위한 머신러닝 모델을 만듭니다.", "다기능 팀과 협력해 확장 가능한 솔루션을 제공합니다.", "애플리케이션 성능을 최적화하고 프로덕션 코드 품질을 유지합니다.", "대화형 에이전트와 리드 생성을 위한 AI 파이프라인을 개발하고 배포했습니다.", "FastAPI와 현대적인 프레임워크로 백엔드 머신러닝 서비스를 구축했습니다.", "고급 자연어 처리 워크플로를 위해 LangChain을 통합했습니다.", "프로덕션 환경을 위한 AI 모델 성능과 확장성을 최적화했습니다."] }
     ],
     "/projects": [
       { selector: ".intro-note", texts: ["의료, 교육, 법률 기술, 우주 탐사, 개발자 도구, 통신, 데이터 제품 분야에서 진행한 100개 이상의 AI 프로젝트 중 일부입니다."] },
