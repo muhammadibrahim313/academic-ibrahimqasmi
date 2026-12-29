@@ -113,8 +113,8 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
           "Medalla de oro - 1.er puesto entre 836 participantes y 109 equipos.",
           "Medalla de plata - 2.º puesto entre 1.056 participantes y 126 equipos.",
           "2.º puesto por un plugin de WordPress que agiliza los flujos de desarrollo con generación automática de código y funciones de optimización.",
-          "1.er puesto por la plataforma sanitaria con IA Dr. Well entre más de 100 participantes.",
-          "2.º puesto con PeriodCare, centrado en el seguimiento de la salud menstrual con apoyo de IA.",
+          "1.er puesto en ULEFUSA y 2.º en la clasificación conjunta con Dr. Well, un panel de salud con consejos de IA.",
+          "2.º puesto con HerPeriod, que registra el ciclo, responde preguntas y ayuda a encontrar un médico.",
           "Ganador de la publicación más votada entre 785 equipos y 3.736 participantes.",
           "Finalista Top 6 entre 511 participantes y 63 equipos."
         ]
@@ -199,7 +199,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
     ],
     "/hackathons": [
       { selector: ".intro-note", texts: ["50개 이상의 해커톤과 대회에 참가했으며 5개 행사에서 심사위원 또는 운영자로 활동했습니다. 아래는 주요 해커톤과 성과입니다."] },
-      { selector: ".achievement-card p", texts: ["금메달 - 836명의 참가자와 109개 팀 중 1위.", "은메달 - 1,056명의 참가자와 126개 팀 중 2위.", "자동 코드 생성과 최적화 기능으로 개발 워크플로를 간소화한 WordPress 플러그인으로 2위.", "100명 이상의 참가자 중 Dr. Well AI 의료 플랫폼으로 1위.", "AI 지원 생리 건강 추적에 초점을 둔 PeriodCare로 2위.", "785개 팀과 3,736명의 참가자 중 최다 좋아요 게시물 수상.", "511명의 참가자와 63개 팀 중 상위 6위 결선 진출."] },
+      { selector: ".achievement-card p", texts: ["금메달 - 836명의 참가자와 109개 팀 중 1위.", "은메달 - 1,056명의 참가자와 126개 팀 중 2위.", "자동 코드 생성과 최적화 기능으로 개발 워크플로를 간소화한 WordPress 플러그인으로 2위.", "AI 조언을 제공하는 건강 대시보드 Dr. Well로 ULEFUSA 1위, 통합 순위 2위.", "생리 주기를 기록하고 질문에 답하며 의사 찾기를 돕는 HerPeriod로 2위.", "785개 팀과 3,736명의 참가자 중 최다 좋아요 게시물 수상.", "511명의 참가자와 63개 팀 중 상위 6위 결선 진출."] },
       { selector: ".profile-link", htmls: ["자세히 보기: <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a> 및 <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"] }
     ],
     "/publications": [

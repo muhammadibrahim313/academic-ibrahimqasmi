@@ -275,8 +275,8 @@
           "Médaille d'or - 1ère place parmi 836 participants et 109 équipes.",
           "Médaille d'argent - 2ème place parmi 1 056 participants et 126 équipes.",
           "2e place pour un plugin WordPress qui rationalise les flux de travail de développement avec des fonctionnalités automatisées de génération et d'optimisation de code.",
-          "1ère place pour la plateforme de santé Dr. Well AI parmi plus de 100 participants.",
-          "2e place avec PeriodCare, axé sur le suivi de la santé menstruelle assisté par l'IA.",
+          "1re place à ULEFUSA et 2e au classement commun avec Dr. Well, un tableau de bord santé avec des conseils par IA.",
+          "2e place avec HerPeriod, qui suit le cycle, répond aux questions et aide à trouver un médecin.",
           "Gagnant de l'article le plus apprécié parmi 785 équipes et 3 736 participants.",
           "Top 6 finaliste parmi 511 participants et 63 équipes."
         ]
@@ -675,8 +675,8 @@
           "Goldmedaille – 1. Platz unter 836 Teilnehmern und 109 Teams.",
           "Silbermedaille – 2. Platz unter 1.056 Teilnehmern und 126 Teams.",
           "2. Platz für ein WordPress-Plugin, das Entwicklungsabläufe mit automatisierten Codegenerierungs- und Optimierungsfunktionen optimiert.",
-          "1. Platz für die KI-Gesundheitsplattform Dr. Well unter über 100 Teilnehmern.",
-          "2. Platz mit PeriodCare, Schwerpunkt auf KI-gestützter Überwachung der Menstruationsgesundheit.",
+          "1. Platz bei ULEFUSA und 2. Platz in der gemeinsamen Wertung mit Dr. Well, einem Gesundheits-Dashboard mit KI-Ratschlägen.",
+          "2. Platz mit HerPeriod: verfolgt den Zyklus, beantwortet Fragen und hilft bei der Arztsuche.",
           "Gewinner des Beitrags mit den meisten Likes bei 785 Teams und 3.736 Teilnehmern.",
           "Top-6-Finalist unter 511 Teilnehmern und 63 Teams."
         ]
@@ -1075,8 +1075,8 @@
           "Medalha de Ouro – 1º lugar entre 836 participantes e 109 equipes.",
           "Medalha de Prata – 2º lugar entre 1.056 participantes e 126 equipes.",
           "2º lugar para um plugin WordPress que agiliza os fluxos de trabalho de desenvolvimento com geração automatizada de código e recursos de otimização.",
-          "1º lugar na plataforma de saúde Dr. Well AI entre mais de 100 participantes.",
-          "2º lugar com PeriodCare, focado em monitoramento de saúde menstrual apoiado por IA.",
+          "1º lugar na ULEFUSA e 2º na classificação conjunta com o Dr. Well, um painel de saúde com conselhos de IA.",
+          "2º lugar com o HerPeriod, que acompanha o ciclo, responde perguntas e ajuda a encontrar um médico.",
           "Vencedor da postagem mais curtida em 785 equipes e 3.736 participantes.",
           "Top 6 finalistas entre 511 participantes e 63 equipes."
         ]
@@ -1475,8 +1475,8 @@
           "Medaglia d'oro - 1° posto tra 836 partecipanti e 109 squadre.",
           "Medaglia d'argento - 2° posto tra 1.056 partecipanti e 126 squadre.",
           "2° posto per un plugin WordPress che semplifica i flussi di lavoro di sviluppo con funzionalità di generazione e ottimizzazione automatizzate del codice.",
-          "1° posto per Dr. Well Piattaforma sanitaria AI tra oltre 100 partecipanti.",
-          "2° posto con PeriodCare, incentrato sul monitoraggio della salute mestruale supportato dall'intelligenza artificiale.",
+          "1° posto a ULEFUSA e 2° nella classifica comune con Dr. Well, un pannello per la salute con consigli dell'IA.",
+          "2° posto con HerPeriod, che segue il ciclo, risponde alle domande e aiuta a trovare un medico.",
           "Vincitore del post con più mi piace tra 785 squadre e 3.736 partecipanti.",
           "Primi 6 finalisti tra 511 partecipanti e 63 squadre."
         ]
@@ -1875,8 +1875,8 @@
           "Altın Madalya - 836 katılımcı ve 109 takım arasında 1. sıra.",
           "Gümüş Madalya - 1.056 katılımcı ve 126 takım arasında 2. sıra.",
           "Otomatik kod oluşturma ve optimizasyon özellikleriyle geliştirme iş akışlarını kolaylaştıran WordPress eklentisi için 2.lik.",
-          "Dr. Well AI sağlık hizmetleri platformu için 100'den fazla katılımcı arasında 1. Sıra.",
-          "Yapay zeka destekli adet sağlığı takibine odaklanan PeriodCare ile 2. sıra.",
+          "Yapay zeka önerileri veren sağlık paneli Dr. Well ile ULEFUSA'da 1., ortak sıralamada 2. sıra.",
+          "Döngüyü takip eden, soruları yanıtlayan ve doktor bulmaya yardım eden HerPeriod ile 2. sıra.",
           "785 takım ve 3.736 katılımcı arasında En Çok Beğenilen Gönderi Kazananı.",
           "511 katılımcı ve 63 takım arasında ilk 6 finalist."
         ]
@@ -2275,8 +2275,8 @@
           "Medali Emas - Juara 1 di antara 836 peserta dan 109 tim.",
           "Medali Perak - Juara 2 di antara 1.056 peserta dan 126 tim.",
           "Juara 2 untuk plugin WordPress yang menyederhanakan alur kerja pengembangan dengan pembuatan kode otomatis dan fitur pengoptimalan.",
-          "Juara 1 untuk Dr. Well platform perawatan kesehatan AI di antara 100+ peserta.",
-          "Juara 2 dengan PeriodCare, fokus pada pelacakan kesehatan menstruasi yang didukung AI.",
+          "Juara 1 di ULEFUSA dan peringkat 2 dalam klasemen gabungan dengan Dr. Well, dasbor kesehatan dengan saran AI.",
+          "Juara 2 dengan HerPeriod, yang mencatat siklus, menjawab pertanyaan, dan membantu mencari dokter.",
           "Pemenang Postingan Paling Banyak Disukai dari 785 tim dan 3.736 peserta.",
           "6 finalis teratas di antara 511 peserta dan 63 tim."
         ]
@@ -2675,8 +2675,8 @@
           "金メダル - 参加者 836 名、109 チーム中 1 位。",
           "銀メダル - 参加者 1,056 名、126 チーム中 2 位。",
           "2 位は、自動コード生成および最適化機能により開発ワークフローを合理化する WordPress プラグインです。",
-          "Dr. Well AI ヘルスケア プラットフォームは 100 名以上の参加者の間で 1 位になりました。",
-          "2 位は PeriodCare で、AI による月経健康追跡に重点を置いています。",
+          "AI が助言する健康ダッシュボード Dr. Well で、ULEFUSA 1 位、合同ランキング 2 位。",
+          "周期を記録し、質問に答え、医師探しを助ける HerPeriod で 2 位。",
           "785 チームと 3,736 人の参加者から最も高く評価された投稿の受賞者。",
           "参加者511名、63チームの中から上位6名がファイナリストに選ばれます。"
         ]
