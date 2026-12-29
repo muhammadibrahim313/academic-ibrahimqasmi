@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/assets/My_CV.pdf",
+      "destination": "https://drive.google.com/file/d/1sLtg4vr4zjvbf39W14sOC_6MCJDpY7ni/view?usp=sharing",
+      "permanent": false
+    },
+    {
       "source": "/",
       "destination": "/about",
       "permanent": true
