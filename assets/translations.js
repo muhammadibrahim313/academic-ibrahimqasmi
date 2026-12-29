@@ -122,16 +122,15 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       { selector: ".profile-link", htmls: ["Más detalles: <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a> y <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"] }
     ],
     "/publications": [
-      { selector: ".intro-note", htmls: ["Investigación seleccionada en IA explicable para la salud, análisis forense de imágenes biomédicas y sostenibilidad. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Ver mi perfil de Google Scholar</a>."] },
-      { selector: ".entry h2", texts: ["Un marco de IA explicable multifamilia alineado clínicamente para detectar retinopatía diabética en imágenes de fondo de ojo", "Uso de características autosupervisadas congeladas para localizar falsificaciones de copiar y mover en imágenes de investigación biomédica", "IA para reducir la huella de carbono industrial", "Investigación en curso"] },
-      { selector: ".entry-meta", texts: ["Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org", "Muhammad Ibrahim Qasmi | Preprints.org", "Segundo autor | ICCAS Dubai"] },
-      { selector: ".entry-dates", texts: ["21 de mayo de 2026", "Mayo de 2026", "Aceptado - 2025"] },
+      { selector: ".intro-note", htmls: ["Investigación seleccionada en IA explicable para la salud, análisis forense de imágenes biomédicas y modelos de lenguaje. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Ver mi perfil de Google Scholar</a>."] },
+      { selector: ".entry h2", texts: ["Un marco de IA explicable multifamilia alineado clínicamente para detectar retinopatía diabética en imágenes de fondo de ojo", "Uso de características autosupervisadas congeladas para localizar falsificaciones de copiar y mover en imágenes de investigación biomédica", "Investigación en curso"] },
+      { selector: ".entry-meta", texts: ["Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org", "Muhammad Ibrahim Qasmi | Preprints.org"] },
+      { selector: ".entry-dates", texts: ["21 de mayo de 2026", "Mayo de 2026"] },
       {
         selector: ".entry-note",
         htmls: [
           "Clasificador binario DenseNet121 entrenado con 3.662 imágenes de fondo de ojo de APTOS 2019, con una precisión de prueba del 95,45 % y un AUC-ROC de 0,9881. El estudio compara Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++ y Score-CAM para obtener explicaciones clínicamente útiles.",
           "Método basado en características autosupervisadas para detectar y localizar falsificaciones de copiar y mover en imágenes de investigación biomédica, abordando el análisis de integridad científica a escala.",
-          "Predicción y optimización de emisiones mediante aprendizaje automático para sistemas industriales orientados a la sostenibilidad.",
           "<strong>IA agrícola:</strong> Desarrollo de modelos avanzados para predecir el rendimiento de cultivos y tareas relacionadas.",
           "<strong>Imágenes sanitarias e interpretabilidad:</strong> Ampliación de métodos de explicación clínicamente útiles y canalizaciones de análisis de imágenes.",
           "<strong>Interpretabilidad de modelos a gran escala:</strong> Investigación de métodos fiables para comprender sistemas modernos de aprendizaje de representaciones."
@@ -203,11 +202,11 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       { selector: ".profile-link", htmls: ["자세히 보기: <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a> 및 <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"] }
     ],
     "/publications": [
-      { selector: ".intro-note", htmls: ["설명 가능한 의료 AI, 생의학 이미지 포렌식, 지속 가능성 분야의 주요 연구입니다. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar 프로필 보기</a>."] },
-      { selector: ".entry h2", texts: ["안저 이미지에서 당뇨망막병증을 탐지하기 위한 임상 정렬 다중 계열 설명 가능 AI 프레임워크", "생의학 연구 이미지의 복사-이동 위조 위치 탐지를 위한 고정 자기지도 특징 활용", "산업 탄소 발자국 감축을 위한 AI", "진행 중인 연구"] },
-      { selector: ".entry-meta", texts: ["Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org", "Muhammad Ibrahim Qasmi | Preprints.org", "제2저자 | ICCAS Dubai"] },
-      { selector: ".entry-dates", texts: ["2026년 5월 21일", "2026년 5월", "게재 승인 - 2025"] },
-      { selector: ".entry-note", htmls: ["APTOS 2019 망막 안저 이미지 3,662장으로 학습한 DenseNet121 이진 분류기로, 테스트 정확도 95.45%와 AUC-ROC 0.9881을 달성했습니다. 임상적으로 의미 있는 설명을 위해 Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++, Score-CAM을 비교했습니다.", "생의학 연구 이미지에서 복사-이동 위조를 탐지하고 위치를 찾는 자기지도 특징 기반 방법으로, 대규모 연구 무결성 분석을 다룹니다.", "지속 가능성 중심 산업 시스템을 위한 머신러닝 기반 배출량 예측 및 최적화 연구입니다.", "<strong>농업 AI:</strong> 작물 수확량과 관련 예측 작업을 위한 고급 모델을 개발하고 있습니다.", "<strong>의료 영상 및 해석 가능성:</strong> 임상적으로 유용한 설명 방법과 이미지 분석 파이프라인을 확장하고 있습니다.", "<strong>대규모 모델 해석 가능성:</strong> 현대 표현 학습 시스템을 이해하기 위한 신뢰할 수 있는 방법을 연구하고 있습니다."] },
+      { selector: ".intro-note", htmls: ["설명 가능한 의료 AI, 생의학 이미지 포렌식, 언어 모델 분야의 주요 연구입니다. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar 프로필 보기</a>."] },
+      { selector: ".entry h2", texts: ["안저 이미지에서 당뇨망막병증을 탐지하기 위한 임상 정렬 다중 계열 설명 가능 AI 프레임워크", "생의학 연구 이미지의 복사-이동 위조 위치 탐지를 위한 고정 자기지도 특징 활용", "진행 중인 연구"] },
+      { selector: ".entry-meta", texts: ["Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org", "Muhammad Ibrahim Qasmi | Preprints.org"] },
+      { selector: ".entry-dates", texts: ["2026년 5월 21일", "2026년 5월"] },
+      { selector: ".entry-note", htmls: ["APTOS 2019 망막 안저 이미지 3,662장으로 학습한 DenseNet121 이진 분류기로, 테스트 정확도 95.45%와 AUC-ROC 0.9881을 달성했습니다. 임상적으로 의미 있는 설명을 위해 Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++, Score-CAM을 비교했습니다.", "생의학 연구 이미지에서 복사-이동 위조를 탐지하고 위치를 찾는 자기지도 특징 기반 방법으로, 대규모 연구 무결성 분석을 다룹니다.", "<strong>농업 AI:</strong> 작물 수확량과 관련 예측 작업을 위한 고급 모델을 개발하고 있습니다.", "<strong>의료 영상 및 해석 가능성:</strong> 임상적으로 유용한 설명 방법과 이미지 분석 파이프라인을 확장하고 있습니다.", "<strong>대규모 모델 해석 가능성:</strong> 현대 표현 학습 시스템을 이해하기 위한 신뢰할 수 있는 방법을 연구하고 있습니다."] },
       { selector: ".entry .profile-link a", texts: ["프리프린트 읽기", "프리프린트 읽기"] },
       { selector: ".section-heading", texts: ["기술 글쓰기"] },
       { selector: ".comp-table th", texts: ["글", "게시일", "주제"] },

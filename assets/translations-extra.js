@@ -292,7 +292,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Recherche sélectionnée sur l'IA explicable en matière de soins de santé, la criminalistique de l'image biomédicale et la durabilité. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Afficher mon profil Google Scholar</a>."
+          "Recherche sélectionnée sur l'IA explicable en matière de soins de santé, la criminalistique de l'image biomédicale et les modèles de langage. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Afficher mon profil Google Scholar</a>."
         ]
       },
       {
@@ -300,7 +300,6 @@
         "texts": [
           "Un cadre d'IA explicable multifamilial cliniquement aligné pour la détection de la rétinopathie diabétique sur les images du fond d'œil",
           "Exploitation de fonctionnalités auto-supervisées gelées pour la localisation de contrefaçons par copie et déplacement dans les images de recherche biomédicale",
-          "L’IA pour la réduction de l’empreinte carbone industrielle",
           "Recherche en cours"
         ]
       },
@@ -308,16 +307,14 @@
         "selector": ".entry-meta",
         "texts": [
           "Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org",
-          "Muhammad Ibrahim Qasmi | Preprints.org",
-          "2ème auteur | ICCAS Dubai"
+          "Muhammad Ibrahim Qasmi | Preprints.org"
         ]
       },
       {
         "selector": ".entry-dates",
         "texts": [
           "21 mai 2026",
-          "mai 2026",
-          "Accepté - 2025"
+          "mai 2026"
         ]
       },
       {
@@ -325,7 +322,6 @@
         "htmls": [
           "Un classificateur binaire DenseNet121 formé sur 3 662 images du fond d'œil rétinien APTOS 2019, atteignant une précision de test de 95,45 % et une AUC-ROC de 0,9881. L'étude compare Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++ et Score-CAM pour des explications cliniquement significatives.",
           "Une méthode auto-supervisée basée sur des fonctionnalités pour détecter et localiser les falsifications par déplacement de copie dans les images de recherche biomédicale, abordant l'analyse de l'intégrité de la recherche à grande échelle.",
-          "Prévision et optimisation des émissions basées sur l'apprentissage automatique pour les systèmes industriels axés sur la durabilité.",
           "<strong>IA agricole</strong> : développement de modèles de prévision avancés pour le rendement des cultures et les tâches de prévision associées.",
           "<strong>Imagerie médicale et interprétabilité :</strong> Extension des méthodes d'explication et des pipelines d'analyse d'images cliniquement utiles.",
           "<strong>Interprétabilité des modèles à grande échelle :</strong> recherche de méthodes fiables pour comprendre les systèmes modernes d'apprentissage et de représentation."
@@ -692,7 +688,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Ausgewählte Forschung zu erklärbarer KI im Gesundheitswesen, biomedizinischer Bildforensik und Nachhaltigkeit. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Mein Google Scholar-Profil anzeigen</a>."
+          "Ausgewählte Forschung zu erklärbarer KI im Gesundheitswesen, biomedizinischer Bildforensik und Sprachmodellen. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Mein Google Scholar-Profil anzeigen</a>."
         ]
       },
       {
@@ -700,7 +696,6 @@
         "texts": [
           "Ein klinisch abgestimmtes, erklärbares KI-Framework für mehrere Familien zur Erkennung diabetischer Retinopathie auf Fundusbildern",
           "Nutzung eingefrorener, selbstüberwachter Funktionen zur Lokalisierung von Copy-Move-Fälschungen in biomedizinischen Forschungsbildern",
-          "KI zur Reduzierung des industriellen CO2-Fußabdrucks",
           "Forschung im Gange"
         ]
       },
@@ -708,16 +703,14 @@
         "selector": ".entry-meta",
         "texts": [
           "Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org",
-          "Muhammad Ibrahim Qasmi | Preprints.org",
-          "2. Autor | ICCAS Dubai"
+          "Muhammad Ibrahim Qasmi | Preprints.org"
         ]
       },
       {
         "selector": ".entry-dates",
         "texts": [
           "21. Mai 2026",
-          "Mai 2026",
-          "Akzeptiert – 2025"
+          "Mai 2026"
         ]
       },
       {
@@ -725,7 +718,6 @@
         "htmls": [
           "Ein binärer DenseNet121-Klassifikator, der auf 3.662 APTOS 2019-Netzhautfundusbildern trainiert wurde und eine Testgenauigkeit von 95,45 % und einen AUC-ROC von 0,9881 erreicht. Die Studie vergleicht Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++ und Score-CAM für klinisch bedeutsame Erklärungen.",
           "Eine selbstüberwachte, merkmalsbasierte Methode zur Erkennung und Lokalisierung von Copy-Move-Fälschungen in biomedizinischen Forschungsbildern, die sich mit der Analyse der Forschungsintegrität im großen Maßstab befasst.",
-          "Durch maschinelles Lernen gesteuerte Emissionsprognose und -optimierung für auf Nachhaltigkeit ausgerichtete Industriesysteme.",
           "<strong>Landwirtschaftliche KI:</strong> Entwicklung fortschrittlicher Vorhersagemodelle für Ernteerträge und damit verbundene Prognoseaufgaben.",
           "<strong>Bildgebung und Interpretierbarkeit im Gesundheitswesen:</strong> Erweiterung klinisch nützlicher Erklärungsmethoden und Bildanalyse-Pipelines.",
           "<strong>Interpretierbarkeit von Modellen im großen Maßstab:</strong> Untersuchung zuverlässiger Methoden zum Verständnis moderner Darstellungs-Lernsysteme."
@@ -1092,7 +1084,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Pesquisa selecionada em IA explicável de saúde, análise forense de imagens biomédicas e sustentabilidade. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Ver meu perfil Google Scholar</a>."
+          "Pesquisa selecionada em IA explicável de saúde, análise forense de imagens biomédicas e modelos de linguagem. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Ver meu perfil Google Scholar</a>."
         ]
       },
       {
@@ -1100,7 +1092,6 @@
         "texts": [
           "Uma estrutura de IA explicável multifamiliar clinicamente alinhada para detecção de retinopatia diabética em imagens de fundo de olho",
           "Explorando recursos auto-supervisionados congelados para localização de falsificação de cópia e movimentação em imagens de pesquisa biomédica",
-          "IA para redução da pegada de carbono industrial",
           "Pesquisa em andamento"
         ]
       },
@@ -1108,16 +1099,14 @@
         "selector": ".entry-meta",
         "texts": [
           "Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org",
-          "Muhammad Ibrahim Qasmi | Preprints.org",
-          "2º Autor | ICCAS Dubai"
+          "Muhammad Ibrahim Qasmi | Preprints.org"
         ]
       },
       {
         "selector": ".entry-dates",
         "texts": [
           "21 de maio de 2026",
-          "Maio de 2026",
-          "Aceito - 2025"
+          "Maio de 2026"
         ]
       },
       {
@@ -1125,7 +1114,6 @@
         "htmls": [
           "Um classificador binário DenseNet121 treinou em 3.662 imagens de fundo de retina APTOS 2019, alcançando 95,45% de precisão de teste e 0,9881 AUC-ROC. O estudo compara Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++ e Score-CAM para explicações clinicamente significativas.",
           "Um método auto-supervisionado baseado em recursos para detectar e localizar falsificações de cópia e movimento em imagens de pesquisa biomédica, abordando a análise de integridade da pesquisa em escala.",
-          "Previsão e otimização de emissões baseadas em aprendizado de máquina para sistemas industriais com foco na sustentabilidade.",
           "<strong>IA agrícola:</strong> desenvolvimento de modelos avançados de previsão para o rendimento das colheitas e tarefas de previsão relacionadas.",
           "<strong>Imagens e interpretabilidade em cuidados de saúde:</strong> Ampliando métodos de explicação clinicamente úteis e pipelines de análise de imagens.",
           "<strong>Interpretabilidade do modelo em grande escala:</strong> Investigar métodos confiáveis ​​para compreender sistemas modernos de aprendizagem de representação."
@@ -1492,7 +1480,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Ricerche selezionate su intelligenza artificiale sanitaria spiegabile, analisi forense di immagini biomediche e sostenibilità. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Visualizza il mio profilo Google Scholar</a>."
+          "Ricerche selezionate su intelligenza artificiale sanitaria spiegabile, analisi forense di immagini biomediche e modelli linguistici. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Visualizza il mio profilo Google Scholar</a>."
         ]
       },
       {
@@ -1500,7 +1488,6 @@
         "texts": [
           "Un quadro di intelligenza artificiale spiegabile per più famiglie clinicamente allineato per il rilevamento della retinopatia diabetica sulle immagini del fondo oculare",
           "Sfruttare le funzionalità auto-supervisionate congelate per la localizzazione di contraffazioni Copy-Move nelle immagini di ricerca biomedica",
-          "L’intelligenza artificiale per la riduzione dell’impronta di carbonio industriale",
           "Ricerca in corso"
         ]
       },
@@ -1508,16 +1495,14 @@
         "selector": ".entry-meta",
         "texts": [
           "Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org",
-          "Muhammad Ibrahim Qasmi | Preprints.org",
-          "2° Autore | ICCAS Dubai"
+          "Muhammad Ibrahim Qasmi | Preprints.org"
         ]
       },
       {
         "selector": ".entry-dates",
         "texts": [
           "21 maggio 2026",
-          "Maggio 2026",
-          "Accettato - 2025"
+          "Maggio 2026"
         ]
       },
       {
@@ -1525,7 +1510,6 @@
         "htmls": [
           "Un classificatore binario DenseNet121 addestrato su 3.662 immagini del fondo retinale APTOS 2019, ottenendo una precisione del test del 95,45% e un AUC-ROC di 0,9881. Lo studio confronta Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++ e Score-CAM per spiegazioni clinicamente significative.",
           "Un metodo autosuperato basato su funzionalità per rilevare e localizzare la falsificazione di copia-spostamento nelle immagini di ricerca biomedica, affrontando l'analisi dell'integrità della ricerca su larga scala.",
-          "Previsione e ottimizzazione delle emissioni basate sull'apprendimento automatico per sistemi industriali focalizzati sulla sostenibilità.",
           "<strong>AI agricola:</strong> sviluppo di modelli di previsione avanzati per la resa dei raccolti e relative attività di previsione.",
           "<strong>Imaging sanitario e interpretabilità:</strong> estensione di metodi di spiegazione clinicamente utili e di pipeline di analisi delle immagini.",
           "<strong>Interpretabilità del modello su larga scala:</strong> studio di metodi affidabili per comprendere i moderni sistemi di rappresentazione-apprendimento."
@@ -1892,7 +1876,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Açıklanabilir sağlık hizmeti yapay zekası, biyomedikal görüntü adli bilimi ve sürdürülebilirlik alanında seçilmiş araştırmalar. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar profilimi görüntüle</a>."
+          "Açıklanabilir sağlık hizmeti yapay zekası, biyomedikal görüntü adli bilimi ve dil modelleri alanında seçilmiş araştırmalar. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar profilimi görüntüle</a>."
         ]
       },
       {
@@ -1900,7 +1884,6 @@
         "texts": [
           "Fundus Görüntülerinde Diyabetik Retinopati Tespiti için Klinik Olarak Uyumlu Çok Aileli Açıklanabilir Yapay Zeka Çerçevesi",
           "Biyomedikal Araştırma Görüntülerinde Kopyalama-Taşıma Sahteciliği Yerelleştirmesi için Dondurulmuş Kendi Kendini Denetleyen Özelliklerden Yararlanma",
-          "Endüstriyel Karbon Ayak İzinin Azaltılması için Yapay Zeka",
           "Araştırma Devam Ediyor"
         ]
       },
@@ -1908,16 +1891,14 @@
         "selector": ".entry-meta",
         "texts": [
           "Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org",
-          "Muhammad Ibrahim Qasmi | Preprints.org",
-          "2. Yazar | ICCAS Dubai"
+          "Muhammad Ibrahim Qasmi | Preprints.org"
         ]
       },
       {
         "selector": ".entry-dates",
         "texts": [
           "21 Mayıs 2026",
-          "Mayıs 2026",
-          "Kabul edildi - 2025"
+          "Mayıs 2026"
         ]
       },
       {
@@ -1925,7 +1906,6 @@
         "htmls": [
           "3.662 APTOS 2019 retinal fundus görüntüsü üzerinde eğitilmiş bir DenseNet121 ikili sınıflandırıcı, %95,45 test doğruluğu ve 0,9881 AUC-ROC elde etti. Çalışma, klinik olarak anlamlı açıklamalar için Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++ ve Score-CAM'i karşılaştırır.",
           "Biyomedikal araştırma görüntülerinde kopyala-hareket sahteciliğini tespit etmek ve yerelleştirmek için kendi kendini denetleyen, özellik tabanlı bir yöntem olup, araştırma bütünlüğü analizini geniş ölçekte ele alır.",
-          "Sürdürülebilirlik odaklı endüstriyel sistemler için makine öğrenimi odaklı emisyon tahmini ve optimizasyonu.",
           "<strong>Tarımsal yapay zeka:</strong> Mahsul verimi ve ilgili tahmin görevleri için gelişmiş tahmin modelleri geliştirmek.",
           "<strong>Sağlık hizmetlerinde görüntüleme ve yorumlanabilirlik:</strong> Klinik açıdan yararlı açıklama yöntemlerinin ve görüntü analizi ardışık düzenlerinin genişletilmesi.",
           "<strong>Büyük ölçekli model yorumlanabilirliği:</strong> Modern temsil-öğrenme sistemlerini anlamak için güvenilir yöntemlerin araştırılması."
@@ -2292,7 +2272,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Penelitian terpilih dalam AI perawatan kesehatan yang dapat dijelaskan, forensik gambar biomedis, dan keberlanjutan. <a href=\"https://scholar.google.com/itations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Lihat profil Google Scholar saya</a>."
+          "Penelitian terpilih dalam AI perawatan kesehatan yang dapat dijelaskan, forensik gambar biomedis, dan model bahasa. <a href=\"https://scholar.google.com/itations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Lihat profil Google Scholar saya</a>."
         ]
       },
       {
@@ -2300,7 +2280,6 @@
         "texts": [
           "Kerangka AI Multi-Keluarga yang Dapat Dijelaskan Secara Klinis untuk Deteksi Retinopati Diabetik pada Gambar Fundus",
           "Memanfaatkan Fitur Frozen Self-Supervised untuk Lokalisasi Pemalsuan Copy-Move dalam Gambar Penelitian Biomedis",
-          "AI untuk Pengurangan Jejak Karbon Industri",
           "Penelitian Sedang Berlangsung"
         ]
       },
@@ -2308,16 +2287,14 @@
         "selector": ".entry-meta",
         "texts": [
           "Muhammad Ibrahim Qasmi, Aqib Rehman Pirzada, Saira Akram Mughal | Preprints.org",
-          "Muhammad Ibrahim Qasmi | Preprints.org",
-          "Penulis ke-2 | ICCAS Dubai"
+          "Muhammad Ibrahim Qasmi | Preprints.org"
         ]
       },
       {
         "selector": ".entry-dates",
         "texts": [
           "21 Mei 2026",
-          "Mei 2026",
-          "Diterima - 2025"
+          "Mei 2026"
         ]
       },
       {
@@ -2325,7 +2302,6 @@
         "htmls": [
           "Pengklasifikasi biner DenseNet121 dilatih pada 3.662 gambar fundus retina APTOS 2019, mencapai akurasi pengujian 95,45% dan AUC-ROC 0,9881. Penelitian ini membandingkan Occlusion Sensitivity, LIME, RISE, Integrated Gradients, Grad-CAM++, dan Score-CAM untuk penjelasan yang bermakna secara klinis.",
           "Metode berbasis fitur yang diawasi sendiri untuk mendeteksi dan melokalisasi pemalsuan copy-move pada gambar penelitian biomedis, menangani analisis integritas penelitian dalam skala besar.",
-          "Perkiraan dan optimalisasi emisi berbasis pembelajaran mesin untuk sistem industri yang berfokus pada keberlanjutan.",
           "<strong>AI Pertanian:</strong> Mengembangkan model prediksi tingkat lanjut untuk hasil panen dan tugas perkiraan terkait.",
           "<strong>Pencitraan dan kemampuan interpretasi layanan kesehatan:</strong> Memperluas metode penjelasan dan jalur analisis gambar yang berguna secara klinis.",
           "<strong>Interpretabilitas model skala besar:</strong> Menyelidiki metode yang andal untuk memahami sistem pembelajaran representasi modern."
@@ -2692,7 +2668,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "説明可能なヘルスケア AI、生物医学画像法医学、持続可能性に関する厳選された研究。 <a href=\"https://scholar.google.com/quotes?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar プロフィールを表示</a>します。"
+          "説明可能なヘルスケア AI、生物医学画像法医学、言語モデルに関する厳選された研究。 <a href=\"https://scholar.google.com/quotes?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar プロフィールを表示</a>します。"
         ]
       },
       {
@@ -2700,7 +2676,6 @@
         "texts": [
           "眼底画像上で糖尿病性網膜症を検出するための、臨床的に調整された多家族の説明可能な AI フレームワーク",
           "凍結された自己教師あり特徴を利用して生物医学研究画像におけるコピームーブ偽造の位置特定を行う",
-          "産業用二酸化炭素排出量削減のための AI",
           "進行中の研究"
         ]
       },
@@ -2708,16 +2683,14 @@
         "selector": ".entry-meta",
         "texts": [
           "Muhammad Ibrahim Qasmi、Aqib Rehman Pirzada、Saira Akram Mughal | Preprints.org",
-          "Muhammad Ibrahim Qasmi | Preprints.org",
-          "2 番目の著者 | ICCAS Dubai"
+          "Muhammad Ibrahim Qasmi | Preprints.org"
         ]
       },
       {
         "selector": ".entry-dates",
         "texts": [
           "2026 年 5 月 21 日",
-          "2026年5月",
-          "承認済み - 2025 年"
+          "2026年5月"
         ]
       },
       {
@@ -2725,7 +2698,6 @@
         "htmls": [
           "DenseNet121 バイナリ分類器は 3,662 枚の APTOS 2019 網膜眼底画像でトレーニングされ、95.45% の検査精度と 0.9881 AUC-ROC を達成しました。この研究では、臨床的に意味のある説明を得るために、Occlusion Sensitivity、LIME、RISE、Integrated Gradients、Grad-CAM++、Score-CAM をベンチマークしています。",
           "生物医学研究画像内のコピー移動偽造を検出して位置特定するための自己教師型特徴ベースの手法で、大規模な研究整合性分析に取り組みます。",
-          "持続可能性を重視した産業システム向けの機械学習による排出予測と最適化。",
           "<strong>農業 AI:</strong> 作物収量および関連する予測タスクのための高度な予測モデルを開発します。",
           "<strong>ヘルスケアの画像処理と解釈可能性:</strong> 臨床的に役立つ説明方法と画像分析パイプラインを拡張します。",
           "<strong>大規模モデルの解釈可能性:</strong> 最新の表現学習システムを理解するための信頼できる方法を調査します。"
