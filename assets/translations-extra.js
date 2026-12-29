@@ -2272,7 +2272,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Penelitian terpilih dalam AI perawatan kesehatan yang dapat dijelaskan, forensik gambar biomedis, dan model bahasa. <a href=\"https://scholar.google.com/itations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Lihat profil Google Scholar saya</a>."
+          "Penelitian terpilih dalam AI perawatan kesehatan yang dapat dijelaskan, forensik gambar biomedis, dan model bahasa. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Lihat profil Google Scholar saya</a>."
         ]
       },
       {
@@ -2668,7 +2668,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "説明可能なヘルスケア AI、生物医学画像法医学、言語モデルに関する厳選された研究。 <a href=\"https://scholar.google.com/quotes?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar プロフィールを表示</a>します。"
+          "説明可能なヘルスケア AI、生物医学画像法医学、言語モデルに関する厳選された研究。 <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar プロフィールを表示</a>します。"
         ]
       },
       {
