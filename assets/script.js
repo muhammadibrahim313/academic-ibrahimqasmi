@@ -30,11 +30,12 @@
       "nav.publications": "Publications",
       "nav.community": "Community & Volunteer",
       "about.role": "AI Engineer | 3x Kaggle Grandmaster | 7x Hackathon Winner",
-      "competition.gold": "Gold Medal",
+      "competition.first": "1st Place",
       "competition.silver": "Silver Medal",
       "competition.bronze": "Bronze Medal",
       "competition.top": "Top",
-      "competition.result": "View result on Kaggle",
+      "competition.solution": "Read the solution",
+      "competition.certificate": "Certificate",
       "competition.open": "Open competition",
       "competition.profile": "View full Kaggle competitions profile",
       "footer": "Copyright 2026 Muhammad Ibrahim Qasmi"
@@ -61,11 +62,12 @@
       "nav.publications": "Publicaciones",
       "nav.community": "Comunidad y voluntariado",
       "about.role": "Ingeniero de IA | 3x Gran Maestro de Kaggle | 7x ganador de hackatones",
-      "competition.gold": "Medalla de oro",
+      "competition.first": "1.er puesto",
       "competition.silver": "Medalla de plata",
       "competition.bronze": "Medalla de bronce",
       "competition.top": "Top",
-      "competition.result": "Ver resultado en Kaggle",
+      "competition.solution": "Leer la solución",
+      "competition.certificate": "Certificado",
       "competition.open": "Abrir competición",
       "competition.profile": "Ver el perfil completo de competiciones de Kaggle",
       "footer": "Derechos de autor 2026 Muhammad Ibrahim Qasmi"
@@ -92,11 +94,12 @@
       "nav.publications": "출판물",
       "nav.community": "커뮤니티 및 봉사",
       "about.role": "AI 엔지니어 | 3x Kaggle 그랜드마스터 | 7x 해커톤 우승",
-      "competition.gold": "금메달",
+      "competition.first": "1위",
       "competition.silver": "은메달",
       "competition.bronze": "동메달",
       "competition.top": "상위",
-      "competition.result": "Kaggle 결과 보기",
+      "competition.solution": "풀이 읽기",
+      "competition.certificate": "인증서",
       "competition.open": "대회 열기",
       "competition.profile": "전체 Kaggle 대회 프로필 보기",
       "footer": "저작권 2026 Muhammad Ibrahim Qasmi"
@@ -207,8 +210,8 @@
     document.querySelectorAll(".competition-result").forEach((badge) => {
       if (!badge.dataset.resultKey && !badge.dataset.resultValue) {
         const result = badge.textContent.trim();
-        badge.dataset.resultKey = result === "Gold Medal"
-          ? "competition.gold"
+        badge.dataset.resultKey = result === "1st Place"
+          ? "competition.first"
           : result === "Silver Medal"
             ? "competition.silver"
             : result === "Bronze Medal"
@@ -227,9 +230,11 @@
 
     document.querySelectorAll(".competition-action").forEach((action) => {
       if (!action.dataset.actionKey) {
-        action.dataset.actionKey = action.textContent.includes("View result")
-          ? "competition.result"
-          : "competition.open";
+        action.dataset.actionKey = action.textContent.includes("solution")
+          ? "competition.solution"
+          : action.textContent.includes("Certificate")
+            ? "competition.certificate"
+            : "competition.open";
       }
       setText(action, translate(action.dataset.actionKey));
     });
