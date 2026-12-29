@@ -4,7 +4,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       {
         selector: ".text-block p",
         htmls: [
-          "Soy <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, científico de datos e ingeniero de IA centrado en crear sistemas prácticos de aprendizaje automático. <strong class=\"bio-milestone\">Con 19 años</strong>, me convertí en el Gran Maestro de Kaggle 3x más joven de Pakistán y el primero del país en Notebooks, Discussions y Datasets, y en junio de 2026 mis datasets alcanzaron el puesto <strong class=\"rank-one\">#1</strong> del mundo. Trabajo en toda la pila de IA, desde aprendizaje automático clásico y aprendizaje profundo hasta visión por computador, sistemas RAG, aplicaciones con LLM e IA agéntica. Actualmente trabajo a tiempo completo como científico de datos en BluWhale, una startup estadounidense, y he creado más de 100 proyectos de IA en salud, educación, tecnología legal, exploración espacial y productos de datos. He participado en más de 50 hackatones, obtenido siete victorias internacionales y puestos de finalista, y acompaño a futuros científicos de datos mediante Topmate, talleres, seminarios web y programas comunitarios."
+          "Soy <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, científico de datos e ingeniero de IA centrado en crear sistemas prácticos de aprendizaje automático. <strong class=\"bio-milestone\">Con 19 años</strong>, me convertí en el Gran Maestro de Kaggle 3x más joven de Pakistán y el primero del país en Notebooks, Discussions y Datasets, y en junio de 2026 mis datasets alcanzaron el puesto <strong class=\"rank-one\">#1</strong> del mundo. Trabajo en toda la pila de IA, desde aprendizaje automático clásico y aprendizaje profundo hasta visión por computador, sistemas RAG, aplicaciones con LLM e IA agéntica. Actualmente trabajo a tiempo completo como científico de datos en BluWhale, una startup estadounidense, y he creado más de 100 proyectos de IA en salud, educación, tecnología legal, exploración espacial y productos de datos. He participado en más de 50 hackatones y competiciones, obtenido siete victorias internacionales y puestos de finalista, y acompaño a futuros científicos de datos mediante Topmate, talleres, seminarios web y programas comunitarios."
         ]
       },
       {
@@ -106,7 +106,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       }
     ],
     "/hackathons": [
-      { selector: ".intro-note", texts: ["He participado en más de 50 hackatones y he sido juez u organizador en más de 3 eventos importantes. A continuación se muestran hackatones y resultados seleccionados."] },
+      { selector: ".intro-note", texts: ["He participado en más de 50 hackatones y competiciones, y he sido juez u organizador en cinco eventos. A continuación se muestran hackatones y resultados seleccionados."] },
       {
         selector: ".achievement-card p",
         texts: [
@@ -161,7 +161,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
   },
   ko: {
     "/about": [
-      { selector: ".text-block p", htmls: ["저는 실용적인 머신러닝 시스템을 만드는 데이터 과학자이자 AI 엔지니어 <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>입니다. <strong class=\"bio-milestone\">19세에</strong> 파키스탄 최연소이자 최초로 Notebooks, Discussions, Datasets 세 분야에서 Kaggle 그랜드마스터가 되었고, 2026년 6월에는 Datasets 부문 세계 <strong class=\"rank-one\">#1</strong> 순위에 올랐습니다. 고전적 머신러닝과 딥러닝부터 컴퓨터 비전, RAG 시스템, LLM 애플리케이션, 에이전틱 AI까지 전체 AI 스택을 다룹니다. 현재 미국 스타트업 BluWhale에서 데이터 과학자로 근무하며 의료, 교육, 법률 기술, 우주 탐사, 데이터 제품 분야에서 100개 이상의 AI 프로젝트를 만들었습니다. 50개 이상의 해커톤에 참가해 7회의 국제 우승과 결선 진출을 기록했으며, Topmate, 워크숍, 웨비나, 커뮤니티 프로그램을 통해 예비 데이터 과학자들을 멘토링하고 있습니다."] },
+      { selector: ".text-block p", htmls: ["저는 실용적인 머신러닝 시스템을 만드는 데이터 과학자이자 AI 엔지니어 <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>입니다. <strong class=\"bio-milestone\">19세에</strong> 파키스탄 최연소이자 최초로 Notebooks, Discussions, Datasets 세 분야에서 Kaggle 그랜드마스터가 되었고, 2026년 6월에는 Datasets 부문 세계 <strong class=\"rank-one\">#1</strong> 순위에 올랐습니다. 고전적 머신러닝과 딥러닝부터 컴퓨터 비전, RAG 시스템, LLM 애플리케이션, 에이전틱 AI까지 전체 AI 스택을 다룹니다. 현재 미국 스타트업 BluWhale에서 데이터 과학자로 근무하며 의료, 교육, 법률 기술, 우주 탐사, 데이터 제품 분야에서 100개 이상의 AI 프로젝트를 만들었습니다. 50개 이상의 해커톤과 대회에 참가해 7회의 국제 우승과 결선 진출을 기록했으며, Topmate, 워크숍, 웨비나, 커뮤니티 프로그램을 통해 예비 데이터 과학자들을 멘토링하고 있습니다."] },
       { selector: ".stat-item span", texts: ["Kaggle 그랜드마스터", "해커톤 우승", "Topmate 멘토", "AI 프로젝트", "멘토링 시간", "Kaggle Datasets, 2026년 6월"] },
       { selector: ".stat-item strong", texts: ["3x", "7x", "상위 0.1%", "100+", "500+", "#1"] }
     ],
@@ -198,7 +198,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       { selector: ".achievement-card p", texts: ["연례 프로그래밍 퍼즐 대회에서 세계 222위, 파키스탄 2위를 기록했습니다.", "Meta의 글로벌 경쟁 프로그래밍 대회에서 1라운드에 진출했습니다.", "Team BeTa Degree의 일원으로 500개 이상 팀 중 65위를 기록하며 고급 알고리즘 및 최적화 문제를 해결했습니다.", "Berkeley 경쟁 프로그래밍 챌린지에서 Team BeTa Force의 일원으로 브론즈 티어를 획득했습니다.", "모든 라운드를 완료하고 Harvard 퍼즐 해결 대회 인증을 획득했습니다."] }
     ],
     "/hackathons": [
-      { selector: ".intro-note", texts: ["50개 이상의 해커톤에 참가했으며 3개 이상의 주요 행사에서 심사위원 또는 운영자로 활동했습니다. 아래는 주요 해커톤과 성과입니다."] },
+      { selector: ".intro-note", texts: ["50개 이상의 해커톤과 대회에 참가했으며 5개 행사에서 심사위원 또는 운영자로 활동했습니다. 아래는 주요 해커톤과 성과입니다."] },
       { selector: ".achievement-card p", texts: ["금메달 - 836명의 참가자와 109개 팀 중 1위.", "은메달 - 1,056명의 참가자와 126개 팀 중 2위.", "자동 코드 생성과 최적화 기능으로 개발 워크플로를 간소화한 WordPress 플러그인으로 2위.", "100명 이상의 참가자 중 Dr. Well AI 의료 플랫폼으로 1위.", "AI 지원 생리 건강 추적에 초점을 둔 PeriodCare로 2위.", "785개 팀과 3,736명의 참가자 중 최다 좋아요 게시물 수상.", "511명의 참가자와 63개 팀 중 상위 6위 결선 진출."] },
       { selector: ".profile-link", htmls: ["자세히 보기: <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a> 및 <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"] }
     ],
