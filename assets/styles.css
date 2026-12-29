@@ -721,6 +721,7 @@ button:focus-visible {
 }
 
 .entry,
+.paper,
 .timeline-entry {
   max-width: 710px;
   margin: 0 auto;
@@ -755,6 +756,7 @@ button:focus-visible {
   padding: 8px;
 }
 
+.paper-meta,
 .entry-meta {
   margin: 8px 0 0;
   color: var(--text-main);
@@ -762,6 +764,7 @@ button:focus-visible {
   font-style: italic;
 }
 
+.paper-date,
 .entry-dates {
   margin: 7px 0 12px;
   color: var(--text-soft);
@@ -1333,4 +1336,22 @@ html:is([lang="ko"], [lang="ja"]):is([data-font="petit"], [data-font="qwitcher"]
     grid-template-columns: 1fr;
   }
 
+}
+
+/* Newer papers. They look like an entry, but have their own name: translations find the older entries by position. */
+.paper h2 {
+  margin: 0 0 6px;
+}
+
+.paper .paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 10px 0 0;
+}
+
+.paper .paper-text {
+  margin: 8px 0 0;
+  color: var(--muted);
+  line-height: 1.7;
 }
