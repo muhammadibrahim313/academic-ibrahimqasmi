@@ -362,8 +362,8 @@
       {
         "selector": ".comp-table tbody td:nth-child(2)",
         "texts": [
-          "25 janvier 2025",
-          "1 avril 2025",
+          "25 janvier 2026",
+          "1 avril 2026",
           "22 octobre 2024",
           "16 juillet 2024",
           "6 juillet 2024",
@@ -758,8 +758,8 @@
       {
         "selector": ".comp-table tbody td:nth-child(2)",
         "texts": [
-          "25. Januar 2025",
-          "1. April 2025",
+          "25. Januar 2026",
+          "1. April 2026",
           "22. Okt. 2024",
           "16. Juli 2024",
           "6. Juli 2024",
@@ -1154,8 +1154,8 @@
       {
         "selector": ".comp-table tbody td:nth-child(2)",
         "texts": [
-          "25 de janeiro de 2025",
-          "1º de abril de 2025",
+          "25 de janeiro de 2026",
+          "1º de abril de 2026",
           "22 de outubro de 2024",
           "16 de julho de 2024",
           "6 de julho de 2024",
@@ -1550,8 +1550,8 @@
       {
         "selector": ".comp-table tbody td:nth-child(2)",
         "texts": [
-          "25 gennaio 2025",
-          "1 aprile 2025",
+          "25 gennaio 2026",
+          "1 aprile 2026",
           "22 ottobre 2024",
           "16 luglio 2024",
           "6 luglio 2024",
@@ -1946,8 +1946,8 @@
       {
         "selector": ".comp-table tbody td:nth-child(2)",
         "texts": [
-          "25 Ocak 2025",
-          "1 Nis 2025",
+          "25 Ocak 2026",
+          "1 Nis 2026",
           "22 Ekim 2024",
           "16 Temmuz 2024",
           "6 Temmuz 2024",
@@ -2342,8 +2342,8 @@
       {
         "selector": ".comp-table tbody td:nth-child(2)",
         "texts": [
-          "25 Januari 2025",
-          "1 April 2025",
+          "25 Januari 2026",
+          "1 April 2026",
           "22 Oktober 2024",
           "16 Juli 2024",
           "6 Juli 2024",
@@ -2738,8 +2738,8 @@
       {
         "selector": ".comp-table tbody td:nth-child(2)",
         "texts": [
-          "2025 年 1 月 25 日",
-          "2025 年 4 月 1 日",
+          "2026 年 1 月 25 日",
+          "2026 年 4 月 1 日",
           "2024 年 10 月 22 日",
           "2024 年 7 月 16 日",
           "2024 年 7 月 6 日",
