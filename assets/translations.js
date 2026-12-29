@@ -140,7 +140,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       { selector: ".section-heading", texts: ["Escritura técnica"] },
       { selector: ".comp-table th", texts: ["Artículo", "Publicado", "Tema"] },
       { selector: ".comp-table tbody a", texts: ["Despliega tu primer modelo de aprendizaje automático como una API pública", "Cómo participar en competiciones de Kaggle usando MCP en VS Code", "NLP: donde las máquinas encuentran el significado", "Acelera tu instalación de Python: consigue velocidades 100 veces mayores", "Cero: el héroe que solemos pasar por alto", "29 notebooks revolucionarios de Kaggle que todo científico de datos necesita"] },
-      { selector: ".comp-table tbody td:nth-child(2)", texts: ["25 ene 2025", "1 abr 2025", "22 oct 2024", "16 jul 2024", "6 jul 2024", "2024"] },
+      { selector: ".comp-table tbody td:nth-child(2)", texts: ["25 ene 2026", "1 abr 2026", "22 oct 2024", "16 jul 2024", "6 jul 2024", "2024"] },
       { selector: ".comp-table tbody td:nth-child(3)", texts: ["Python, despliegue de ML", "Kaggle, MCP", "NLP, IA", "Herramientas de Python", "Matemáticas", "Kaggle, ciencia de datos"] }
     ],
     "/community-leadership": [
@@ -211,7 +211,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       { selector: ".section-heading", texts: ["기술 글쓰기"] },
       { selector: ".comp-table th", texts: ["글", "게시일", "주제"] },
       { selector: ".comp-table tbody a", texts: ["첫 머신러닝 모델을 공개 API로 배포하기", "VS Code에서 MCP로 Kaggle 대회 제출하기", "NLP: 기계와 의미가 만나는 곳", "Python 설치 속도를 100배 높이는 방법", "0: 우리가 자주 간과하는 영웅", "모든 데이터 과학자에게 필요한 혁신적인 Kaggle 노트북 29개"] },
-      { selector: ".comp-table tbody td:nth-child(2)", texts: ["2025년 1월 25일", "2025년 4월 1일", "2024년 10월 22일", "2024년 7월 16일", "2024년 7월 6일", "2024"] },
+      { selector: ".comp-table tbody td:nth-child(2)", texts: ["2026년 1월 25일", "2026년 4월 1일", "2024년 10월 22일", "2024년 7월 16일", "2024년 7월 6일", "2024"] },
       { selector: ".comp-table tbody td:nth-child(3)", texts: ["Python, ML 배포", "Kaggle, MCP", "NLP, AI", "Python 도구", "수학", "Kaggle, 데이터 과학"] }
     ],
     "/community-leadership": [
