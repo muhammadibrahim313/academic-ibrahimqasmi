@@ -62,7 +62,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
     "/projects": [
       { selector: ".intro-note", texts: ["Selección de más de 100 proyectos de IA en salud, educación, tecnología legal, exploración espacial, herramientas para desarrolladores, telecomunicaciones y productos de datos."] },
       { selector: ".section-heading", texts: ["Proyectos destacados", "Archivo de proyectos", "Habilidades técnicas"] },
-      { selector: ".project-badge", texts: ["1.er puesto", "1.er puesto", "Finalista", "2.º puesto", "2.º puesto", "Top 5", "IA legal", "IA generativa"] },
+      { selector: ".project-badge", texts: ["1.er puesto", "1.er puesto", "Finalista", "2.º puesto", "2.º puesto", "Top 6", "IA legal", "IA generativa"] },
       {
         selector: ".project-card p",
         texts: [
@@ -180,7 +180,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
     "/projects": [
       { selector: ".intro-note", texts: ["의료, 교육, 법률 기술, 우주 탐사, 개발자 도구, 통신, 데이터 제품 분야에서 진행한 100개 이상의 AI 프로젝트 중 일부입니다."] },
       { selector: ".section-heading", texts: ["주요 프로젝트", "프로젝트 아카이브", "기술 역량"] },
-      { selector: ".project-badge", texts: ["1위", "1위", "준우승", "2위", "2위", "상위 5", "법률 AI", "생성형 AI"] },
+      { selector: ".project-badge", texts: ["1위", "1위", "결선 진출", "2위", "2위", "상위 6", "법률 AI", "생성형 AI"] },
       { selector: ".project-card p", texts: ["AI 기반 인사이트와 개인화된 추천을 제공하는 생리 주기 추적 여성 건강 플랫폼입니다.", "생체 지표 추적, 진료 예약, 개인화된 안내를 제공하는 AI 건강 대시보드입니다.", "기업과 해외 구매자를 연결하는 AI 지원 글로벌 전자상거래 구매자 발굴 플랫폼입니다.", "AI 에이전트와 우주 기술로 우주 식민지화 문제를 다루는 화성 탐사 프로젝트입니다.", "자동 코드 생성과 최적화로 개발 과정을 간소화하는 WordPress 플러그인입니다.", "자동 편집과 효과를 제공하는 TikTok 및 YouTube Shorts용 AI 숏폼 영상 제작 도구입니다.", "검색 증강 생성을 활용한 AI 기반 법률 문서 검토 및 분석 플랫폼입니다.", "전문적인 캠페인 콘텐츠와 시각 자료를 생성하는 AI 마케팅 스튜디오입니다."] },
       { selector: ".project-links a:not([href*='github.com'])", texts: ["라이브 데모", "라이브 데모", "라이브 데모", "라이브 데모", "라이브 데모", "라이브 데모"] },
       { selector: ".project-table th", texts: ["프로젝트", "주요 기능", "저장소"] },

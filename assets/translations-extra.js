@@ -132,7 +132,7 @@
           "Finaliste",
           "2ème place",
           "2ème place",
-          "Top 5",
+          "Top 6",
           "IA juridique",
           "IA générative"
         ]
@@ -529,10 +529,10 @@
         "texts": [
           "1. Platz",
           "1. Platz",
-          "Zweiter",
+          "Finalist",
           "2. Platz",
           "2. Platz",
-          "Top 5",
+          "Top 6",
           "Legale KI",
           "Generative KI"
         ]
@@ -929,10 +929,10 @@
         "texts": [
           "1º Lugar",
           "1º Lugar",
-          "Vice-campeão",
+          "Finalista",
           "2º Lugar",
           "2º Lugar",
-          "5 principais",
+          "6 principais",
           "IA jurídica",
           "IA generativa"
         ]
@@ -1329,10 +1329,10 @@
         "texts": [
           "1° posto",
           "1° posto",
-          "Secondo classificato",
+          "Finalista",
           "2° posto",
           "2° posto",
-          "Primi 5",
+          "Primi 6",
           "IA legale",
           "IA generativa"
         ]
@@ -1729,10 +1729,10 @@
         "texts": [
           "1. sıra",
           "1. sıra",
-          "İkinci",
+          "Finalist",
           "2. Sıra",
           "2. Sıra",
-          "İlk 5",
+          "İlk 6",
           "Yasal yapay zeka",
           "Üretken Yapay Zeka"
         ]
@@ -2129,10 +2129,10 @@
         "texts": [
           "Juara 1",
           "Juara 1",
-          "Juara kedua",
+          "Finalis",
           "Juara 2",
           "Juara 2",
-          "5 teratas",
+          "6 teratas",
           "AI Hukum",
           "AI generatif"
         ]
@@ -2529,10 +2529,10 @@
         "texts": [
           "1位",
           "1位",
-          "準優勝",
+          "ファイナリスト",
           "2位",
           "2位",
-          "トップ5",
+          "トップ6",
           "リーガルAI",
           "生成AI"
         ]
