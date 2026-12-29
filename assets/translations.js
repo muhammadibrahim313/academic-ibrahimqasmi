@@ -4,12 +4,12 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       {
         selector: ".text-block p",
         htmls: [
-          "Soy <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, científico de datos e ingeniero de IA centrado en crear sistemas prácticos de aprendizaje automático. <strong class=\"bio-milestone\">Con 19 años</strong>, me convertí en el Gran Maestro de Kaggle 3x más joven de Pakistán y el primero del país en Notebooks, Discussions y Datasets, alcanzando el puesto <strong class=\"rank-one\">#1</strong> mundial. Trabajo en toda la pila de IA, desde aprendizaje automático clásico y aprendizaje profundo hasta visión por computador, sistemas RAG, aplicaciones con LLM e IA agéntica. Actualmente trabajo a tiempo completo como científico de datos en BluWhale, una startup estadounidense, y he creado más de 100 proyectos de IA en salud, educación, tecnología legal, exploración espacial y productos de datos. He participado en más de 50 hackatones, obtenido siete victorias internacionales y puestos de finalista, y acompaño a futuros científicos de datos mediante Topmate, talleres, seminarios web y programas comunitarios."
+          "Soy <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, científico de datos e ingeniero de IA centrado en crear sistemas prácticos de aprendizaje automático. <strong class=\"bio-milestone\">Con 19 años</strong>, me convertí en el Gran Maestro de Kaggle 3x más joven de Pakistán y el primero del país en Notebooks, Discussions y Datasets, y en junio de 2026 mis datasets alcanzaron el puesto <strong class=\"rank-one\">#1</strong> del mundo. Trabajo en toda la pila de IA, desde aprendizaje automático clásico y aprendizaje profundo hasta visión por computador, sistemas RAG, aplicaciones con LLM e IA agéntica. Actualmente trabajo a tiempo completo como científico de datos en BluWhale, una startup estadounidense, y he creado más de 100 proyectos de IA en salud, educación, tecnología legal, exploración espacial y productos de datos. He participado en más de 50 hackatones, obtenido siete victorias internacionales y puestos de finalista, y acompaño a futuros científicos de datos mediante Topmate, talleres, seminarios web y programas comunitarios."
         ]
       },
       {
         selector: ".stat-item span",
-        texts: ["Gran Maestro de Kaggle", "Ganador de hackatones", "Mentor de Topmate", "Proyectos de IA", "Horas de mentoría", "Clasificación global de Kaggle"]
+        texts: ["Gran Maestro de Kaggle", "Ganador de hackatones", "Mentor de Topmate", "Proyectos de IA", "Horas de mentoría", "Kaggle Datasets, junio de 2026"]
       },
       { selector: ".stat-item strong", texts: ["3x", "7x", "Top 0,1%", "100+", "500+", "#1"] }
     ],
@@ -88,7 +88,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       { selector: ".profile-link a", texts: ["Explorar el perfil completo de GitHub"] }
     ],
     "/competitions": [
-      { selector: ".intro-note", htmls: ["Como Gran Maestro de Kaggle 3x que ha alcanzado el puesto <strong class=\"rank-one\">#1</strong> mundial, compito en NLP, visión por computador, imágenes biomédicas, diseño de arquitecturas neuronales y aprendizaje automático aplicado."] },
+      { selector: ".intro-note", htmls: ["Como Gran Maestro de Kaggle 3x y <strong class=\"rank-one\">#1</strong> del mundo en Datasets en junio de 2026, compito en NLP, visión por computador, imágenes biomédicas, diseño de arquitecturas neuronales y aprendizaje automático aplicado."] },
       { selector: ".competition-standing strong", texts: ["1.º", "26.º", "35.º", "65.º", "80.º", "137.º", "20.º", "60.º", "70.º"] },
       { selector: ".competition-standing span", texts: ["de 164 equipos", "de 2.963 equipos", "de 3.805 equipos", "de 1.564 equipos", "de 2.674 equipos", "de 1.424 equipos", "de más de 3.700 equipos", "de más de 300 equipos", "de 450 equipos"] }
     ],
@@ -161,8 +161,8 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
   },
   ko: {
     "/about": [
-      { selector: ".text-block p", htmls: ["저는 실용적인 머신러닝 시스템을 만드는 데이터 과학자이자 AI 엔지니어 <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>입니다. <strong class=\"bio-milestone\">19세에</strong> 파키스탄 최연소이자 최초로 Notebooks, Discussions, Datasets 세 분야에서 Kaggle 그랜드마스터가 되어 세계 <strong class=\"rank-one\">#1</strong> 순위에 올랐습니다. 고전적 머신러닝과 딥러닝부터 컴퓨터 비전, RAG 시스템, LLM 애플리케이션, 에이전틱 AI까지 전체 AI 스택을 다룹니다. 현재 미국 스타트업 BluWhale에서 데이터 과학자로 근무하며 의료, 교육, 법률 기술, 우주 탐사, 데이터 제품 분야에서 100개 이상의 AI 프로젝트를 만들었습니다. 50개 이상의 해커톤에 참가해 7회의 국제 우승과 결선 진출을 기록했으며, Topmate, 워크숍, 웨비나, 커뮤니티 프로그램을 통해 예비 데이터 과학자들을 멘토링하고 있습니다."] },
-      { selector: ".stat-item span", texts: ["Kaggle 그랜드마스터", "해커톤 우승", "Topmate 멘토", "AI 프로젝트", "멘토링 시간", "Kaggle 세계 순위"] },
+      { selector: ".text-block p", htmls: ["저는 실용적인 머신러닝 시스템을 만드는 데이터 과학자이자 AI 엔지니어 <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>입니다. <strong class=\"bio-milestone\">19세에</strong> 파키스탄 최연소이자 최초로 Notebooks, Discussions, Datasets 세 분야에서 Kaggle 그랜드마스터가 되었고, 2026년 6월에는 Datasets 부문 세계 <strong class=\"rank-one\">#1</strong> 순위에 올랐습니다. 고전적 머신러닝과 딥러닝부터 컴퓨터 비전, RAG 시스템, LLM 애플리케이션, 에이전틱 AI까지 전체 AI 스택을 다룹니다. 현재 미국 스타트업 BluWhale에서 데이터 과학자로 근무하며 의료, 교육, 법률 기술, 우주 탐사, 데이터 제품 분야에서 100개 이상의 AI 프로젝트를 만들었습니다. 50개 이상의 해커톤에 참가해 7회의 국제 우승과 결선 진출을 기록했으며, Topmate, 워크숍, 웨비나, 커뮤니티 프로그램을 통해 예비 데이터 과학자들을 멘토링하고 있습니다."] },
+      { selector: ".stat-item span", texts: ["Kaggle 그랜드마스터", "해커톤 우승", "Topmate 멘토", "AI 프로젝트", "멘토링 시간", "Kaggle Datasets, 2026년 6월"] },
       { selector: ".stat-item strong", texts: ["3x", "7x", "상위 0.1%", "100+", "500+", "#1"] }
     ],
     "/education": [
@@ -189,7 +189,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
       { selector: ".profile-link a", texts: ["전체 GitHub 프로필 보기"] }
     ],
     "/competitions": [
-      { selector: ".intro-note", htmls: ["세계 <strong class=\"rank-one\">#1</strong> 순위에 오른 3x Kaggle 그랜드마스터로서 NLP, 컴퓨터 비전, 생의학 영상, 신경망 아키텍처 설계, 응용 머신러닝 분야에서 경쟁하고 있습니다."] },
+      { selector: ".intro-note", htmls: ["2026년 6월 Datasets 부문 세계 <strong class=\"rank-one\">#1</strong> 순위에 오른 3x Kaggle 그랜드마스터로서 NLP, 컴퓨터 비전, 생의학 영상, 신경망 아키텍처 설계, 응용 머신러닝 분야에서 경쟁하고 있습니다."] },
       { selector: ".competition-standing strong", texts: ["1위", "26위", "35위", "65위", "80위", "137위", "20위", "60위", "70위"] },
       { selector: ".competition-standing span", texts: ["164개 팀 중", "2,963개 팀 중", "3,805개 팀 중", "1,564개 팀 중", "2,674개 팀 중", "1,424개 팀 중", "3,700개 이상 팀 중", "300개 이상 팀 중", "450개 팀 중"] }
     ],

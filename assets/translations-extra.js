@@ -6,7 +6,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Je suis <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, un Data Scientist et un ingénieur en IA axé sur la création de systèmes d'apprentissage automatique pratiques. <strong class=\"bio-milestone\">À 19 ans</strong>, je suis devenu le plus jeune et le tout premier Grand Maître 3x Kaggle du Pakistan dans les domaines des cahiers, des discussions et des ensembles de données, atteignant le rang mondial <strong class=\"rank-one\">#1</strong>. Je travaille sur l'ensemble de la pile d'IA, de l'apprentissage automatique classique et de l'apprentissage profond à la vision par ordinateur, en passant par les systèmes RAG, les applications LLM et l'IA agentique. Je suis actuellement Data Scientist à temps plein chez BluWhale, une startup basée aux États-Unis, et j'ai construit plus de 100 projets d'IA dans les domaines de la santé, de l'éducation, de la technologie juridique, de l'exploration spatiale et des produits de données. J'ai participé à plus de 50 hackathons, remporté sept victoires internationales et placements finalistes, et encadré des aspirants data scientists à travers Topmate, des ateliers, des webinaires et des programmes communautaires."
+          "Je suis <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, un Data Scientist et un ingénieur en IA axé sur la création de systèmes d'apprentissage automatique pratiques. <strong class=\"bio-milestone\">À 19 ans</strong>, je suis devenu le plus jeune et le tout premier Grand Maître 3x Kaggle du Pakistan dans les domaines des cahiers, des discussions et des ensembles de données, et en juin 2026 mes jeux de données ont atteint le rang mondial <strong class=\"rank-one\">#1</strong>. Je travaille sur l'ensemble de la pile d'IA, de l'apprentissage automatique classique et de l'apprentissage profond à la vision par ordinateur, en passant par les systèmes RAG, les applications LLM et l'IA agentique. Je suis actuellement Data Scientist à temps plein chez BluWhale, une startup basée aux États-Unis, et j'ai construit plus de 100 projets d'IA dans les domaines de la santé, de l'éducation, de la technologie juridique, de l'exploration spatiale et des produits de données. J'ai participé à plus de 50 hackathons, remporté sept victoires internationales et placements finalistes, et encadré des aspirants data scientists à travers Topmate, des ateliers, des webinaires et des programmes communautaires."
         ]
       },
       {
@@ -17,7 +17,7 @@
           "Topmate Mentor",
           "Projets d'IA",
           "Heures de mentorat",
-          "Rang mondial Kaggle"
+          "Kaggle Datasets, juin 2026"
         ]
       },
       {
@@ -212,7 +212,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "En tant que Grand Maître 3x Kaggle ayant atteint le rang mondial <strong class=\"rank-one\">#1</strong>, je participe à des compétitions dans les domaines de la PNL, de la vision par ordinateur, de l'imagerie biomédicale, de la conception d'architecture neuronale et de l'apprentissage automatique appliqué."
+          "En tant que Grand Maître 3x Kaggle, <strong class=\"rank-one\">#1</strong> mondial dans Datasets en juin 2026, je participe à des compétitions dans les domaines de la PNL, de la vision par ordinateur, de l'imagerie biomédicale, de la conception d'architecture neuronale et de l'apprentissage automatique appliqué."
         ]
       },
       {
@@ -406,7 +406,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Ich bin <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, ein Datenwissenschaftler und KI-Ingenieur, der sich auf den Aufbau praktischer Systeme für maschinelles Lernen konzentriert. <strong class=\"bio-milestone\">Mit 19</strong> wurde ich Pakistans jüngster und erster 3x Kaggle-Großmeister in den Bereichen Notizbücher, Diskussionen und Datensätze und erreichte den globalen Rang <strong class=\"rank-one\">Nr. 1</strong>. Ich arbeite mit dem gesamten KI-Stack, vom klassischen maschinellen Lernen und Deep Learning bis hin zu Computer Vision, RAG-Systemen, LLM-Anwendungen und agentischer KI. Ich bin derzeit Vollzeit-Datenwissenschaftler bei BluWhale, einem in den USA ansässigen Startup, und habe über 100 KI-Projekte in den Bereichen Gesundheitswesen, Bildung, Rechtstechnologie, Weltraumforschung und Datenprodukte aufgebaut. Ich habe an über 50 Hackathons teilgenommen, sieben internationale Siege und Finalistenplatzierungen errungen und bin Mentor angehender Datenwissenschaftler durch Topmate, Workshops, Webinare und Community-Programme."
+          "Ich bin <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, ein Datenwissenschaftler und KI-Ingenieur, der sich auf den Aufbau praktischer Systeme für maschinelles Lernen konzentriert. <strong class=\"bio-milestone\">Mit 19</strong> wurde ich Pakistans jüngster und erster 3x Kaggle-Großmeister in den Bereichen Notizbücher, Diskussionen und Datensätze, und im Juni 2026 erreichten meine Datensätze weltweit <strong class=\"rank-one\">Platz 1</strong>. Ich arbeite mit dem gesamten KI-Stack, vom klassischen maschinellen Lernen und Deep Learning bis hin zu Computer Vision, RAG-Systemen, LLM-Anwendungen und agentischer KI. Ich bin derzeit Vollzeit-Datenwissenschaftler bei BluWhale, einem in den USA ansässigen Startup, und habe über 100 KI-Projekte in den Bereichen Gesundheitswesen, Bildung, Rechtstechnologie, Weltraumforschung und Datenprodukte aufgebaut. Ich habe an über 50 Hackathons teilgenommen, sieben internationale Siege und Finalistenplatzierungen errungen und bin Mentor angehender Datenwissenschaftler durch Topmate, Workshops, Webinare und Community-Programme."
         ]
       },
       {
@@ -417,7 +417,7 @@
           "Topmate Mentor",
           "KI-Projekte",
           "Mentoring-Stunden",
-          "Globaler Kaggle-Rang"
+          "Kaggle Datasets, Juni 2026"
         ]
       },
       {
@@ -612,7 +612,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Als 3x Kaggle-Großmeister, der den globalen Rang <strong class=\"rank-one\">Nr. 1</strong> erreicht hat, konkurriere ich in den Bereichen NLP, Computer Vision, biomedizinische Bildgebung, Design neuronaler Architektur und angewandtes maschinelles Lernen."
+          "Als 3x Kaggle-Großmeister und weltweite <strong class=\"rank-one\">Nr. 1</strong> bei Datasets im Juni 2026 konkurriere ich in den Bereichen NLP, Computer Vision, biomedizinische Bildgebung, Design neuronaler Architektur und angewandtes maschinelles Lernen."
         ]
       },
       {
@@ -806,7 +806,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Sou <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, cientista de dados e engenheiro de IA focado na construção de sistemas práticos de aprendizado de máquina. <strong class=\"bio-milestone\">Aos 19</strong>, tornei-me o mais jovem e primeiro 3x Kaggle Grande Mestre do Paquistão em Notebooks, Discussões e Conjuntos de Dados, alcançando a <strong class=\"rank-one\">#1</strong> classificação global. Eu trabalho em toda a pilha de IA, desde aprendizado de máquina clássico e aprendizado profundo até visão computacional, sistemas RAG, aplicativos LLM e IA de agência. Atualmente sou cientista de dados em tempo integral na BluWhale, uma startup com sede nos EUA, e construí mais de 100 projetos de IA em saúde, educação, tecnologia jurídica, exploração espacial e produtos de dados. Competi em mais de 50 hackathons, ganhei sete vitórias internacionais e colocações finalistas e orientei aspirantes a cientistas de dados por meio de Topmate, workshops, webinars e programas comunitários."
+          "Sou <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, cientista de dados e engenheiro de IA focado na construção de sistemas práticos de aprendizado de máquina. <strong class=\"bio-milestone\">Aos 19</strong>, tornei-me o mais jovem e primeiro 3x Kaggle Grande Mestre do Paquistão em Notebooks, Discussões e Conjuntos de Dados, e em junho de 2026 meus conjuntos de dados chegaram ao <strong class=\"rank-one\">#1</strong> do mundo. Eu trabalho em toda a pilha de IA, desde aprendizado de máquina clássico e aprendizado profundo até visão computacional, sistemas RAG, aplicativos LLM e IA de agência. Atualmente sou cientista de dados em tempo integral na BluWhale, uma startup com sede nos EUA, e construí mais de 100 projetos de IA em saúde, educação, tecnologia jurídica, exploração espacial e produtos de dados. Competi em mais de 50 hackathons, ganhei sete vitórias internacionais e colocações finalistas e orientei aspirantes a cientistas de dados por meio de Topmate, workshops, webinars e programas comunitários."
         ]
       },
       {
@@ -817,7 +817,7 @@
           "Topmate Mentor",
           "Projetos de IA",
           "Horário de mentoria",
-          "Classificação Global Kaggle"
+          "Kaggle Datasets, junho de 2026"
         ]
       },
       {
@@ -1012,7 +1012,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Como 3x Grande Mestre Kaggle que alcançou o <strong class=\"rank-one\">#1</strong> ranking global, eu compito em PNL, visão computacional, imagens biomédicas, design de arquitetura neural e aprendizado de máquina aplicado."
+          "Como 3x Grande Mestre Kaggle e <strong class=\"rank-one\">#1</strong> do mundo em Datasets em junho de 2026, eu compito em PNL, visão computacional, imagens biomédicas, design de arquitetura neural e aprendizado de máquina aplicado."
         ]
       },
       {
@@ -1206,7 +1206,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Sono <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, un data scientist e ingegnere AI specializzato nella creazione di sistemi pratici di machine learning. <strong class=\"bio-milestone\">A 19</strong>, sono diventato il più giovane e il primo 3x Kaggle Grandmaster in assoluto del Pakistan in taccuini, discussioni e set di dati, raggiungendo il <strong class=\"rank-one\">n. 1</strong> rango globale. Lavoro sull'intero stack dell'intelligenza artificiale, dal machine learning classico e dal deep learning alla visione artificiale, ai sistemi RAG, alle applicazioni LLM e all'intelligenza artificiale degli agenti. Attualmente sono un Data Scientist a tempo pieno presso BluWhale, una startup con sede negli Stati Uniti, e ho realizzato oltre 100 progetti di intelligenza artificiale nei settori della sanità, dell'istruzione, della tecnologia legale, dell'esplorazione dello spazio e dei prodotti relativi ai dati. Ho partecipato a oltre 50 hackathon, ottenuto sette vittorie internazionali e piazzamenti finalisti e ho fatto da mentore ad aspiranti data scientist attraverso Topmate, workshop, webinar e programmi della community."
+          "Sono <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, un data scientist e ingegnere AI specializzato nella creazione di sistemi pratici di machine learning. <strong class=\"bio-milestone\">A 19</strong>, sono diventato il più giovane e il primo 3x Kaggle Grandmaster in assoluto del Pakistan in taccuini, discussioni e set di dati, e a giugno 2026 i miei dataset hanno raggiunto il <strong class=\"rank-one\">n. 1</strong> al mondo. Lavoro sull'intero stack dell'intelligenza artificiale, dal machine learning classico e dal deep learning alla visione artificiale, ai sistemi RAG, alle applicazioni LLM e all'intelligenza artificiale degli agenti. Attualmente sono un Data Scientist a tempo pieno presso BluWhale, una startup con sede negli Stati Uniti, e ho realizzato oltre 100 progetti di intelligenza artificiale nei settori della sanità, dell'istruzione, della tecnologia legale, dell'esplorazione dello spazio e dei prodotti relativi ai dati. Ho partecipato a oltre 50 hackathon, ottenuto sette vittorie internazionali e piazzamenti finalisti e ho fatto da mentore ad aspiranti data scientist attraverso Topmate, workshop, webinar e programmi della community."
         ]
       },
       {
@@ -1217,7 +1217,7 @@
           "Topmate Mentore",
           "Progetti di intelligenza artificiale",
           "Ore di tutoraggio",
-          "Classifica globale Kaggle"
+          "Kaggle Datasets, giugno 2026"
         ]
       },
       {
@@ -1412,7 +1412,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "In qualità di 3x Kaggle Grandmaster che ha raggiunto il rango globale <strong class=\"rank-one\">#1</strong>, competo tra PNL, visione artificiale, imaging biomedico, progettazione di architetture neurali e apprendimento automatico applicato."
+          "In qualità di 3x Kaggle Grandmaster e <strong class=\"rank-one\">n. 1</strong> al mondo in Datasets a giugno 2026, competo tra PNL, visione artificiale, imaging biomedico, progettazione di architetture neurali e apprendimento automatico applicato."
         ]
       },
       {
@@ -1606,7 +1606,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Ben <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, pratik makine öğrenimi sistemleri oluşturmaya odaklanan bir Veri Bilimcisi ve Yapay Zeka Mühendisiyim. <strong class=\"bio-milestone\">19 yaşında</strong>, Not Defterleri, Tartışmalar ve Veri Kümelerinde Pakistan'ın en genç ve ilk 3x Kaggle Büyük Ustası oldum ve dünya çapında <strong class=\"rank-one\">1</strong> sıralamasına ulaştım. Klasik makine öğrenmesi ve derin öğrenmeden bilgisayar görüşüne, RAG sistemlerine, LLM uygulamalarına ve ajansal yapay zekaya kadar tüm yapay zeka yığınında çalışıyorum. Şu anda ABD merkezli bir girişim olan BluWhale'de tam zamanlı Veri Bilimcisiyim ve sağlık, eğitim, hukuk teknolojisi, uzay araştırmaları ve veri ürünleri alanlarında 100'den fazla yapay zeka projesi oluşturdum. 50'den fazla hackathon'da yarıştım, yedi uluslararası galibiyet ve finalist yerleştirmesi kazandım ve Topmate, atölye çalışmaları, web seminerleri ve topluluk programları aracılığıyla gelecek vaat eden veri bilimcilerine mentorluk yaptım."
+          "Ben <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, pratik makine öğrenimi sistemleri oluşturmaya odaklanan bir Veri Bilimcisi ve Yapay Zeka Mühendisiyim. <strong class=\"bio-milestone\">19 yaşında</strong>, Not Defterleri, Tartışmalar ve Veri Kümelerinde Pakistan'ın en genç ve ilk 3x Kaggle Büyük Ustası oldum; Haziran 2026'da veri kümelerim dünyada <strong class=\"rank-one\">1.</strong> sıraya yükseldi. Klasik makine öğrenmesi ve derin öğrenmeden bilgisayar görüşüne, RAG sistemlerine, LLM uygulamalarına ve ajansal yapay zekaya kadar tüm yapay zeka yığınında çalışıyorum. Şu anda ABD merkezli bir girişim olan BluWhale'de tam zamanlı Veri Bilimcisiyim ve sağlık, eğitim, hukuk teknolojisi, uzay araştırmaları ve veri ürünleri alanlarında 100'den fazla yapay zeka projesi oluşturdum. 50'den fazla hackathon'da yarıştım, yedi uluslararası galibiyet ve finalist yerleştirmesi kazandım ve Topmate, atölye çalışmaları, web seminerleri ve topluluk programları aracılığıyla gelecek vaat eden veri bilimcilerine mentorluk yaptım."
         ]
       },
       {
@@ -1617,7 +1617,7 @@
           "Topmate Akıl hocası",
           "Yapay Zeka Projeleri",
           "Mentorluk Saatleri",
-          "Küresel Kaggle Sıralaması"
+          "Kaggle Datasets, Haziran 2026"
         ]
       },
       {
@@ -1812,7 +1812,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "<strong class=\"rank-one\">#1</strong> küresel sıralamaya ulaşan 3 kez Kaggle Büyük Usta olarak, NLP, bilgisayarla görme, biyomedikal görüntüleme, sinir mimarisi tasarımı ve uygulamalı makine öğrenimi alanlarında yarışıyorum."
+          "Haziran 2026'da Datasets alanında dünyada <strong class=\"rank-one\">1.</strong> sıraya yükselen 3 kez Kaggle Büyük Ustası olarak, NLP, bilgisayarla görme, biyomedikal görüntüleme, sinir mimarisi tasarımı ve uygulamalı makine öğrenimi alanlarında yarışıyorum."
         ]
       },
       {
@@ -2006,7 +2006,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "Saya <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, seorang Ilmuwan Data dan Insinyur AI yang berfokus pada pembuatan sistem pembelajaran mesin praktis. <strong class=\"bio-milestone\">Pada usia 19</strong>, saya menjadi Grandmaster 3x Kaggle termuda dan pertama di Pakistan dalam bidang Notebook, Diskusi, dan Kumpulan Data, sehingga mencapai peringkat global <strong class=\"rank-one\">#1</strong>. Saya bekerja di seluruh tumpukan AI, mulai dari pembelajaran mesin klasik dan pembelajaran mendalam hingga visi komputer, sistem RAG, aplikasi LLM, dan AI agen. Saat ini saya adalah Ilmuwan Data penuh waktu di BluWhale, sebuah startup yang berbasis di AS, dan telah membangun 100+ proyek AI di bidang perawatan kesehatan, pendidikan, teknologi hukum, eksplorasi ruang angkasa, dan produk data. Saya telah berkompetisi di lebih dari 50 hackathon, meraih tujuh kemenangan internasional dan penempatan finalis, serta membimbing calon ilmuwan data melalui Topmate, lokakarya, webinar, dan program komunitas."
+          "Saya <strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong>, seorang Ilmuwan Data dan Insinyur AI yang berfokus pada pembuatan sistem pembelajaran mesin praktis. <strong class=\"bio-milestone\">Pada usia 19</strong>, saya menjadi Grandmaster 3x Kaggle termuda dan pertama di Pakistan dalam bidang Notebook, Diskusi, dan Kumpulan Data, dan pada Juni 2026 kumpulan data saya menempati peringkat <strong class=\"rank-one\">#1</strong> dunia. Saya bekerja di seluruh tumpukan AI, mulai dari pembelajaran mesin klasik dan pembelajaran mendalam hingga visi komputer, sistem RAG, aplikasi LLM, dan AI agen. Saat ini saya adalah Ilmuwan Data penuh waktu di BluWhale, sebuah startup yang berbasis di AS, dan telah membangun 100+ proyek AI di bidang perawatan kesehatan, pendidikan, teknologi hukum, eksplorasi ruang angkasa, dan produk data. Saya telah berkompetisi di lebih dari 50 hackathon, meraih tujuh kemenangan internasional dan penempatan finalis, serta membimbing calon ilmuwan data melalui Topmate, lokakarya, webinar, dan program komunitas."
         ]
       },
       {
@@ -2017,7 +2017,7 @@
           "Topmate Mentor",
           "Proyek AI",
           "Jam Bimbingan",
-          "Peringkat Kaggle Global"
+          "Kaggle Datasets, Juni 2026"
         ]
       },
       {
@@ -2212,7 +2212,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "Sebagai Grandmaster Kaggle 3x yang telah mencapai peringkat global <strong class=\"rank-one\">#1</strong>, saya bersaing dalam bidang NLP, visi komputer, pencitraan biomedis, desain arsitektur saraf, dan pembelajaran mesin terapan."
+          "Sebagai Grandmaster Kaggle 3x dan <strong class=\"rank-one\">#1</strong> dunia di Datasets pada Juni 2026, saya bersaing dalam bidang NLP, visi komputer, pencitraan biomedis, desain arsitektur saraf, dan pembelajaran mesin terapan."
         ]
       },
       {
@@ -2406,7 +2406,7 @@
       {
         "selector": ".text-block p",
         "htmls": [
-          "私は<strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong> で、実用的な機械学習システムの構築に重点を置いているデータ サイエンティスト兼 AI エンジニアです。私は<strong class=\"bio-milestone\">19 歳</strong>で、パキスタン最年少かつ史上初のノートブック、ディスカッション、データセットの 3x Kaggle グランドマスターとなり、 世界ランク<strong class=\"rank-one\">第 1 位</strong>に到達しました。私は、古典的な機械学習や深層学習から、コンピューター ビジョン、RAG システム、LLM アプリケーション、エージェント AI に至るまで、AI スタック全体にわたって働いています。私は現在、米国を拠点とする新興企業 BluWhale でフルタイムのデータ サイエンティストを務めており、ヘルスケア、教育、法的技術、宇宙探査、データ製品にわたる 100 以上の AI プロジェクトを構築してきました。私は 50 回以上のハッカソンに参加し、7 回の国際的な優勝とファイナリストの地位を獲得し、Topmate、ワークショップ、ウェビナー、コミュニティ プログラムを通じて意欲的なデータ サイエンティストを指導してきました。"
+          "私は<strong class=\"bio-name\">Muhammad Ibrahim Qasmi</strong> で、実用的な機械学習システムの構築に重点を置いているデータ サイエンティスト兼 AI エンジニアです。私は<strong class=\"bio-milestone\">19 歳</strong>で、パキスタン最年少かつ史上初のノートブック、ディスカッション、データセットの 3x Kaggle グランドマスターとなり、2026 年 6 月にはデータセット部門で<strong class=\"rank-one\">世界第 1 位</strong>になりました。私は、古典的な機械学習や深層学習から、コンピューター ビジョン、RAG システム、LLM アプリケーション、エージェント AI に至るまで、AI スタック全体にわたって働いています。私は現在、米国を拠点とする新興企業 BluWhale でフルタイムのデータ サイエンティストを務めており、ヘルスケア、教育、法的技術、宇宙探査、データ製品にわたる 100 以上の AI プロジェクトを構築してきました。私は 50 回以上のハッカソンに参加し、7 回の国際的な優勝とファイナリストの地位を獲得し、Topmate、ワークショップ、ウェビナー、コミュニティ プログラムを通じて意欲的なデータ サイエンティストを指導してきました。"
         ]
       },
       {
@@ -2417,7 +2417,7 @@
           "Topmate メンター",
           "AIプロジェクト",
           "メンターシップ時間",
-          "グローバルKaggleランク"
+          "Kaggle Datasets、2026年6月"
         ]
       },
       {
@@ -2612,7 +2612,7 @@
       {
         "selector": ".intro-note",
         "htmls": [
-          "私は<strong class=\"rank-one\">世界ランク 1 位</strong>に到達した 3x Kaggle グランドマスターとして、NLP、コンピューター ビジョン、生物医学的イメージング、ニューラル アーキテクチャ設計、および応用機械学習の分野で競い合っています。"
+          "私は 2026 年 6 月にデータセット部門で<strong class=\"rank-one\">世界 1 位</strong>になった 3x Kaggle グランドマスターとして、NLP、コンピューター ビジョン、生物医学的イメージング、ニューラル アーキテクチャ設計、および応用機械学習の分野で競い合っています。"
         ]
       },
       {
