@@ -119,7 +119,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
           "Finalista Top 6 entre 511 participantes y 63 equipos."
         ]
       },
-      { selector: ".profile-link", htmls: ["Más detalles: <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a> y <a href=\"https://lablab.ai/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"] }
+      { selector: ".profile-link", htmls: ["Más detalles: <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a> y <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"] }
     ],
     "/publications": [
       { selector: ".intro-note", htmls: ["Investigación seleccionada en IA explicable para la salud, análisis forense de imágenes biomédicas y sostenibilidad. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Ver mi perfil de Google Scholar</a>."] },
@@ -200,7 +200,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
     "/hackathons": [
       { selector: ".intro-note", texts: ["50개 이상의 해커톤에 참가했으며 3개 이상의 주요 행사에서 심사위원 또는 운영자로 활동했습니다. 아래는 주요 해커톤과 성과입니다."] },
       { selector: ".achievement-card p", texts: ["금메달 - 836명의 참가자와 109개 팀 중 1위.", "은메달 - 1,056명의 참가자와 126개 팀 중 2위.", "자동 코드 생성과 최적화 기능으로 개발 워크플로를 간소화한 WordPress 플러그인으로 2위.", "100명 이상의 참가자 중 Dr. Well AI 의료 플랫폼으로 1위.", "AI 지원 생리 건강 추적에 초점을 둔 PeriodCare로 2위.", "785개 팀과 3,736명의 참가자 중 최다 좋아요 게시물 수상.", "511명의 참가자와 63개 팀 중 상위 6위 결선 진출."] },
-      { selector: ".profile-link", htmls: ["자세히 보기: <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a> 및 <a href=\"https://lablab.ai/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"] }
+      { selector: ".profile-link", htmls: ["자세히 보기: <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a> 및 <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"] }
     ],
     "/publications": [
       { selector: ".intro-note", htmls: ["설명 가능한 의료 AI, 생의학 이미지 포렌식, 지속 가능성 분야의 주요 연구입니다. <a href=\"https://scholar.google.com/citations?user=vo4psiEAAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar 프로필 보기</a>."] },

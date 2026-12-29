@@ -284,7 +284,7 @@
       {
         "selector": ".profile-link",
         "htmls": [
-          "Plus de détails :\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          et\n          <a href=\"https://lablab.ai/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
+          "Plus de détails :\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          et\n          <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
         ]
       }
     ],
@@ -684,7 +684,7 @@
       {
         "selector": ".profile-link",
         "htmls": [
-          "Weitere Details:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          und\n          <a href=\"https://lablab.ai/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
+          "Weitere Details:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          und\n          <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
         ]
       }
     ],
@@ -1084,7 +1084,7 @@
       {
         "selector": ".profile-link",
         "htmls": [
-          "Mais detalhes:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          e\n          <a href=\"https://lablab.ai/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
+          "Mais detalhes:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          e\n          <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
         ]
       }
     ],
@@ -1484,7 +1484,7 @@
       {
         "selector": ".profile-link",
         "htmls": [
-          "Maggiori dettagli:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          e\n          <a href=\"https://lablab.ai/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
+          "Maggiori dettagli:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          e\n          <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
         ]
       }
     ],
@@ -1884,7 +1884,7 @@
       {
         "selector": ".profile-link",
         "htmls": [
-          "Daha fazla ayrıntı:\n          <a href = \"https://devpost.com/oppoibrahim23\" target = \"_blank\" rel = \"noopener\">Devpost</a>\n          ve\n          <a href = \"https://lablab.ai/u/@qasmi92\" target = \"_blank\" rel = \"noopener\">LabLab.ai</a>"
+          "Daha fazla ayrıntı:\n          <a href = \"https://devpost.com/oppoibrahim23\" target = \"_blank\" rel = \"noopener\">Devpost</a>\n          ve\n          <a href = \"https://lablab.build/u/@qasmi92\" target = \"_blank\" rel = \"noopener\">LabLab.ai</a>"
         ]
       }
     ],
@@ -2284,7 +2284,7 @@
       {
         "selector": ".profile-link",
         "htmls": [
-          "Lebih detailnya:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          dan\n          <a href=\"https://lablab.ai/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
+          "Lebih detailnya:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          dan\n          <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
         ]
       }
     ],
@@ -2684,7 +2684,7 @@
       {
         "selector": ".profile-link",
         "htmls": [
-          "詳細:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          そして\n          <a href=\"https://lablab.ai/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
+          "詳細:\n          <a href=\"https://devpost.com/oppoibrahim23\" target=\"_blank\" rel=\"noopener\">Devpost</a>\n          そして\n          <a href=\"https://lablab.build/u/@qasmi92\" target=\"_blank\" rel=\"noopener\">LabLab.ai</a>"
         ]
       }
     ],
