@@ -1346,12 +1346,14 @@ html:is([lang="ko"], [lang="ja"]):is([data-font="petit"], [data-font="qwitcher"]
 .paper .paper-links {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 6px 22px;
   margin: 10px 0 0;
 }
 
 .paper .paper-text {
   margin: 8px 0 0;
-  color: var(--muted);
-  line-height: 1.7;
+  color: var(--text-detail);
+  line-height: 1.58;
+  font-size: 0.93rem;
 }
