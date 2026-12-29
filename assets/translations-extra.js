@@ -219,14 +219,14 @@
         "selector": ".competition-standing strong",
         "texts": [
           "1er",
-          "26",
-          "35ème",
-          "65ème",
-          "80ème",
-          "137ème",
-          "20",
-          "60ème",
-          "70ème"
+          "26e",
+          "33e",
+          "65e",
+          "79e",
+          "141e",
+          "20e",
+          "60e",
+          "70e"
         ]
       },
       {
@@ -234,10 +234,10 @@
         "texts": [
           "de 164 équipes",
           "de 2 963 équipes",
-          "de 3 805 équipes",
+          "de 3 802 équipes",
           "de 1 564 équipes",
           "de 2 674 équipes",
-          "de 1 424 équipes",
+          "de 1 428 équipes",
           "de plus de 3 700 équipes",
           "de plus de 300 équipes",
           "de 450 équipes"
@@ -618,15 +618,15 @@
       {
         "selector": ".competition-standing strong",
         "texts": [
-          "1",
-          "26",
-          "35",
-          "65",
-          "80",
-          "137",
-          "20",
-          "60",
-          "70"
+          "1.",
+          "26.",
+          "33.",
+          "65.",
+          "79.",
+          "141.",
+          "20.",
+          "60.",
+          "70."
         ]
       },
       {
@@ -634,10 +634,10 @@
         "texts": [
           "von 164 Teams",
           "von 2.963 Teams",
-          "von 3.805 Teams",
+          "von 3.802 Teams",
           "von 1.564 Teams",
           "von 2.674 Teams",
-          "von 1.424 Teams",
+          "von 1.428 Teams",
           "von über 3.700 Teams",
           "von über 300 Teams",
           "von 450 Teams"
@@ -1020,10 +1020,10 @@
         "texts": [
           "1º",
           "26º",
-          "35º",
+          "33º",
           "65º",
-          "80º",
-          "137º",
+          "79º",
+          "141º",
           "20º",
           "60º",
           "70º"
@@ -1034,10 +1034,10 @@
         "texts": [
           "de 164 equipes",
           "de 2.963 equipes",
-          "de 3.805 equipes",
+          "de 3.802 equipes",
           "de 1.564 equipes",
           "de 2.674 equipes",
-          "de 1.424 equipes",
+          "de 1.428 equipes",
           "de mais de 3.700 equipes",
           "de mais de 300 equipes",
           "de 450 equipes"
@@ -1419,14 +1419,14 @@
         "selector": ".competition-standing strong",
         "texts": [
           "1°",
-          "26",
-          "35esimo",
-          "65esimo",
-          "80esimo",
-          "137esimo",
-          "20",
-          "60esimo",
-          "70esimo"
+          "26°",
+          "33°",
+          "65°",
+          "79°",
+          "141°",
+          "20°",
+          "60°",
+          "70°"
         ]
       },
       {
@@ -1434,10 +1434,10 @@
         "texts": [
           "di 164 squadre",
           "di 2.963 squadre",
-          "di 3.805 squadre",
+          "di 3.802 squadre",
           "di 1.564 squadre",
           "di 2.674 squadre",
-          "di 1.424 squadre",
+          "di 1.428 squadre",
           "di oltre 3.700 squadre",
           "di oltre 300 squadre",
           "di 450 squadre"
@@ -1820,10 +1820,10 @@
         "texts": [
           "1.",
           "26.",
-          "35.",
+          "33.",
           "65.",
-          "80.",
-          "137.",
+          "79.",
+          "141.",
           "20.",
           "60.",
           "70."
@@ -1834,10 +1834,10 @@
         "texts": [
           "164 takımdan",
           "2.963 takımdan",
-          "3.805 takımdan",
+          "3.802 takımdan",
           "1.564 takımdan",
           "2.674 takımdan",
-          "1.424 takımdan",
+          "1.428 takımdan",
           "3.700'den fazla takım",
           "300'den fazla takım",
           "450 takımdan"
@@ -2218,13 +2218,13 @@
       {
         "selector": ".competition-standing strong",
         "texts": [
-          "1",
-          "tanggal 26",
-          "tanggal 35",
+          "ke-1",
+          "ke-26",
+          "ke-33",
           "ke-65",
-          "ke-80",
-          "ke-137",
-          "tanggal 20",
+          "ke-79",
+          "ke-141",
+          "ke-20",
           "ke-60",
           "ke-70"
         ]
@@ -2234,10 +2234,10 @@
         "texts": [
           "dari 164 tim",
           "dari 2.963 tim",
-          "dari 3.805 tim",
+          "dari 3.802 tim",
           "dari 1.564 tim",
           "dari 2.674 tim",
-          "dari 1.424 tim",
+          "dari 1.428 tim",
           "dari 3.700+ tim",
           "dari 300+ tim",
           "dari 450 tim"
@@ -2619,12 +2619,12 @@
         "selector": ".competition-standing strong",
         "texts": [
           "1位",
-          "26日",
-          "35位",
+          "26位",
+          "33位",
           "65位",
-          "80位",
-          "137位",
-          "20日",
+          "79位",
+          "141位",
+          "20位",
           "60位",
           "70位"
         ]
@@ -2634,10 +2634,10 @@
         "texts": [
           "164チーム中",
           "2,963チーム中",
-          "3,805チーム中",
+          "3,802チーム中",
           "1,564チーム中",
           "2,674 チーム中",
-          "1,424チーム中",
+          "1,428チーム中",
           "3,700以上のチームの",
           "300以上のチームの",
           "450チーム中"

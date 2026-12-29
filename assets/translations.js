@@ -89,8 +89,8 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
     ],
     "/competitions": [
       { selector: ".intro-note", htmls: ["Como Gran Maestro de Kaggle 3x y <strong class=\"rank-one\">#1</strong> del mundo en Datasets en junio de 2026, compito en NLP, visión por computador, imágenes biomédicas, diseño de arquitecturas neuronales y aprendizaje automático aplicado."] },
-      { selector: ".competition-standing strong", texts: ["1.º", "26.º", "35.º", "65.º", "80.º", "137.º", "20.º", "60.º", "70.º"] },
-      { selector: ".competition-standing span", texts: ["de 164 equipos", "de 2.963 equipos", "de 3.805 equipos", "de 1.564 equipos", "de 2.674 equipos", "de 1.424 equipos", "de más de 3.700 equipos", "de más de 300 equipos", "de 450 equipos"] }
+      { selector: ".competition-standing strong", texts: ["1.º", "26.º", "33.º", "65.º", "79.º", "141.º", "20.º", "60.º", "70.º"] },
+      { selector: ".competition-standing span", texts: ["de 164 equipos", "de 2.963 equipos", "de 3.802 equipos", "de 1.564 equipos", "de 2.674 equipos", "de 1.428 equipos", "de más de 3.700 equipos", "de más de 300 equipos", "de 450 equipos"] }
     ],
     "/coding-competitions": [
       { selector: ".intro-note", texts: ["Resultados seleccionados de competiciones globales de programación y de estilo académico."] },
@@ -190,8 +190,8 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
     ],
     "/competitions": [
       { selector: ".intro-note", htmls: ["2026년 6월 Datasets 부문 세계 <strong class=\"rank-one\">#1</strong> 순위에 오른 3x Kaggle 그랜드마스터로서 NLP, 컴퓨터 비전, 생의학 영상, 신경망 아키텍처 설계, 응용 머신러닝 분야에서 경쟁하고 있습니다."] },
-      { selector: ".competition-standing strong", texts: ["1위", "26위", "35위", "65위", "80위", "137위", "20위", "60위", "70위"] },
-      { selector: ".competition-standing span", texts: ["164개 팀 중", "2,963개 팀 중", "3,805개 팀 중", "1,564개 팀 중", "2,674개 팀 중", "1,424개 팀 중", "3,700개 이상 팀 중", "300개 이상 팀 중", "450개 팀 중"] }
+      { selector: ".competition-standing strong", texts: ["1위", "26위", "33위", "65위", "79위", "141위", "20위", "60위", "70위"] },
+      { selector: ".competition-standing span", texts: ["164개 팀 중", "2,963개 팀 중", "3,802개 팀 중", "1,564개 팀 중", "2,674개 팀 중", "1,428개 팀 중", "3,700개 이상 팀 중", "300개 이상 팀 중", "450개 팀 중"] }
     ],
     "/coding-competitions": [
       { selector: ".intro-note", texts: ["세계적인 코딩 및 학술형 대회에서 거둔 주요 성과입니다."] },
