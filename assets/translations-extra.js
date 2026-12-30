@@ -384,7 +384,7 @@
           "<strong>Juge, organisateur et hôte</strong> – Dirigé les opérations d'un hackathon national d'innovation en IA, encadré des équipes et évalué des solutions sur plusieurs pistes. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Voir l'événement</a>.",
           "<strong>Formateur technique et modérateur</strong> – Animation d'un bootcamp DSA de 6 semaines pour plus de 50 étudiants, animation d'un cours Python de 4 semaines pour plus de 30 débutants et animation d'un atelier intensif sur l'IA générative.",
           "<strong>Conférencier technique</strong> – A organisé quatre sessions sur le début avec Kaggle et la progression vers le statut de Grand Maître pour plus de 200 passionnés de science des données.",
-          "<strong>Meilleur mentor à 0,1 %</strong> – Réalisation de plus de 70 sessions individuelles et de plus de 500 heures de mentorat sur Kaggle, l'évolution de carrière en IA, la stratégie de hackathon et la préparation aux entretiens techniques, avec un taux de réussite de 95 %. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Réservez une séance</a>.",
+          "<strong>Meilleur mentor à 0,1 %</strong> – Réalisation de plus de 70 sessions individuelles et de plus de 500 heures de mentorat sur Kaggle, l'évolution de carrière en IA, la stratégie de hackathon et la préparation aux entretiens techniques, avec une note de 4,9 sur 5 donnée par 78 personnes. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Réservez une séance</a>.",
           "<strong>Volontaire en science des données</strong> (mars-avril 2025) - Contribution à l'analyse des opportunités économiques à l'aide de méthodes appliquées de science des données.",
           "<strong>Conférencier invité</strong> – A animé une session sur les dernières tendances technologiques en 2025, en mettant l'accent sur GenAI et les agents d'IA."
         ]
@@ -774,7 +774,7 @@
           "<strong>Richter, Organisator und Gastgeber</strong> – Leitete den Betrieb eines nationalen KI-Innovations-Hackathons, betreute Teams und evaluierte Lösungen über mehrere Tracks hinweg. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Veranstaltung ansehen</a>.",
           "<strong>Technischer Trainer und Moderator</strong> – Moderierte ein 6-wöchiges DSA-Bootcamp für über 50 Studenten, leitete einen 4-wöchigen Python-Kurs für über 30 Anfänger und hielt einen intensiven Workshop zur generativen KI ab.",
           "<strong>Technischer Redner</strong> – hielt vier Sitzungen über den Beginn mit Kaggle und den Aufstieg zum Großmeisterstatus für mehr als 200 Data-Science-Enthusiasten.",
-          "<strong>Top 0,1 % Mentor</strong> – Führte mehr als 70 Einzelsitzungen und mehr als 500 Mentoring-Stunden zu den Themen Kaggle, KI-Karriereentwicklung, Hackathon-Strategie und technische Interviewvorbereitung durch, mit einer berichteten Erfolgsquote von 95 %. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Buchen Sie eine Sitzung</a>.",
+          "<strong>Top 0,1 % Mentor</strong> – Führte mehr als 70 Einzelsitzungen und mehr als 500 Mentoring-Stunden zu den Themen Kaggle, KI-Karriereentwicklung, Hackathon-Strategie und technische Interviewvorbereitung durch, bewertet mit 4,9 von 5 von 78 Personen. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Buchen Sie eine Sitzung</a>.",
           "<strong>Data Science Volunteer</strong> (März-April 2025) – Beitrag zur Analyse wirtschaftlicher Chancen unter Verwendung angewandter Data-Science-Methoden.",
           "<strong>Gastredner</strong> – hielt eine Sitzung über die neuesten Technologietrends im Jahr 2025 mit Schwerpunkt auf GenAI und KI-Agenten."
         ]
@@ -1164,7 +1164,7 @@
           "<strong>Juiz, Organizador e Anfitrião</strong> - Liderou as operações de um hackathon nacional de inovação em IA, orientou equipes e avaliou soluções em diversas áreas. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Veja o evento</a>.",
           "<strong>Treinador técnico e moderador</strong> - Moderou um bootcamp de DSA de 6 semanas para mais de 50 alunos, ministrou um curso Python de 4 semanas para mais de 30 iniciantes e ministrou um workshop intensivo de IA generativa.",
           "<strong>Palestrante Técnico</strong> - Ministrou quatro sessões sobre como começar com Kaggle e progredir até o status de Grande Mestre para mais de 200 entusiastas da ciência de dados.",
-          "<strong>Mentor Top 0,1%</strong> - Conduziu mais de 70 sessões individuais e mais de 500 horas de mentoria sobre Kaggle, crescimento de carreira em IA, estratégia de hackathon e preparação para entrevistas técnicas, com uma taxa de sucesso relatada de 95%. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Agende uma sessão</a>.",
+          "<strong>Mentor Top 0,1%</strong> - Conduziu mais de 70 sessões individuais e mais de 500 horas de mentoria sobre Kaggle, crescimento de carreira em IA, estratégia de hackathon e preparação para entrevistas técnicas, com nota 4,9 de 5 dada por 78 pessoas. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Agende uma sessão</a>.",
           "<strong>Voluntário de Ciência de Dados</strong> (março-abril de 2025) - Contribuiu para análise de oportunidades econômicas usando métodos aplicados de ciência de dados.",
           "<strong>Palestrante Convidado</strong> - Ministrou uma sessão sobre as últimas tendências tecnológicas em 2025 com foco em GenAI e agentes de IA."
         ]
@@ -1554,7 +1554,7 @@
           "<strong>Giudice, organizzatore e presentatore</strong>: ha guidato le operazioni per un hackathon nazionale sull'innovazione dell'intelligenza artificiale, ha seguito team guidati e ha valutato soluzioni su più percorsi. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Visualizza l'evento</a>.",
           "<strong>Formatore tecnico e moderatore</strong>: ha moderato un bootcamp DSA di 6 settimane per oltre 50 studenti, ha condotto un corso Python di 4 settimane per oltre 30 principianti e ha tenuto un workshop intensivo sull'intelligenza artificiale generativa.",
           "<strong>Relatore tecnico</strong>: ha tenuto quattro sessioni sull'inizio con Kaggle e sul progresso verso lo stato di Grandmaster per oltre 200 appassionati di scienza dei dati.",
-          "<strong>Mentore migliore allo 0,1%</strong>: ha condotto oltre 70 sessioni individuali e oltre 500 ore di tutoraggio su Kaggle, crescita professionale nell'intelligenza artificiale, strategia di hackathon e preparazione ai colloqui tecnici, con una percentuale di successo segnalata del 95%. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Prenota una sessione</a>.",
+          "<strong>Mentore migliore allo 0,1%</strong>: ha condotto oltre 70 sessioni individuali e oltre 500 ore di tutoraggio su Kaggle, crescita professionale nell'intelligenza artificiale, strategia di hackathon e preparazione ai colloqui tecnici, con una valutazione di 4,9 su 5 da 78 persone. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Prenota una sessione</a>.",
           "<strong>Volontario in Data Science</strong> (marzo-aprile 2025): ha contribuito all'analisi delle opportunità economiche utilizzando metodi di data science applicati.",
           "<strong>Relatore ospite</strong>: ha tenuto una sessione sulle ultime tendenze tecnologiche nel 2025 con particolare attenzione a GenAI e agli agenti IA."
         ]
@@ -1944,7 +1944,7 @@
           "<strong>Jüri, Organizatör ve Sunucu</strong> - Ulusal bir yapay zeka inovasyon hackathonunun operasyonlarına liderlik etti, ekiplere danışmanlık yaptı ve çözümleri birden fazla kanalda değerlendirdi. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Etkinliği görüntüleyin</a>.",
           "<strong>Teknik Eğitmen ve Moderatör</strong> - 50'den fazla öğrenci için 6 haftalık bir DSA eğitim kampını yönetti, 30'dan fazla yeni başlayanlar için 4 haftalık bir Python kursu yönetti ve yoğun bir Üretken Yapay Zeka atölyesi düzenledi.",
           "<strong>Teknik Konuşmacı</strong> - 200'den fazla veri bilimi meraklısı için Kaggle ile başlayan ve Büyük Usta statüsüne doğru ilerleyen dört oturum gerçekleştirdi.",
-          "<strong>En İyi %0,1 Mentor</strong> - Kaggle, AI kariyer gelişimi, hackathon stratejisi ve teknik mülakat hazırlığı konularında 70'ten fazla birebir oturum ve 500'den fazla mentorluk saati gerçekleştirdi ve %95'lik bir başarı oranı bildirdi. <a href = \"https://topmate.io/ibrahim_qasmi\" target = \"_blank\" rel = \"noopener\">Bir oturum ayırtın</a>.",
+          "<strong>En İyi %0,1 Mentor</strong> - Kaggle, AI kariyer gelişimi, hackathon stratejisi ve teknik mülakat hazırlığı konularında 70'ten fazla birebir oturum ve 500'den fazla mentorluk saati gerçekleştirdi ve 78 kişiden 5 üzerinden 4,9 puan aldı. <a href = \"https://topmate.io/ibrahim_qasmi\" target = \"_blank\" rel = \"noopener\">Bir oturum ayırtın</a>.",
           "<strong>Veri Bilimi Gönüllüsü</strong> (Mart-Nisan 2025) - Uygulamalı veri bilimi yöntemlerini kullanarak ekonomik fırsat analizine katkıda bulundu.",
           "<strong>Konuk Konuşmacı</strong> - GenAI ve AI aracılarına odaklanan, 2025'teki en son teknoloji trendleri hakkında bir oturum gerçekleştirdi."
         ]
@@ -2334,7 +2334,7 @@
           "<strong>Juri, Penyelenggara & Pembawa Acara</strong> - Memimpin operasional hackathon inovasi AI nasional, membimbing tim, dan mengevaluasi solusi di berbagai jalur. <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">Lihat acara</a>.",
           "<strong>Pelatih & Moderator Teknis</strong> - Memoderasi bootcamp DSA selama 6 minggu untuk 50+ siswa, memimpin kursus Python selama 4 minggu untuk 30+ pemula, dan menyelenggarakan lokakarya AI Generatif yang intensif.",
           "<strong>Pembicara Teknis</strong> - Menyampaikan empat sesi yang dimulai dengan Kaggle dan berlanjut ke status Grandmaster untuk 200+ penggemar ilmu data.",
-          "<strong>0,1% Mentor Teratas</strong> - Melakukan 70+ sesi tatap muka dan 500+ jam bimbingan di Kaggle, pertumbuhan karier AI, strategi hackathon, dan persiapan wawancara teknis, dengan tingkat keberhasilan yang dilaporkan sebesar 95%. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Pesan sesi</a>.",
+          "<strong>0,1% Mentor Teratas</strong> - Melakukan 70+ sesi tatap muka dan 500+ jam bimbingan di Kaggle, pertumbuhan karier AI, strategi hackathon, dan persiapan wawancara teknis, dengan nilai 4,9 dari 5 oleh 78 orang. <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">Pesan sesi</a>.",
           "<strong>Relawan Ilmu Data</strong> (Maret-April 2025) - Berkontribusi pada analisis peluang ekonomi menggunakan metode ilmu data terapan.",
           "<strong>Pembicara Tamu</strong> - Menyampaikan sesi tentang tren teknologi terkini pada tahun 2025 dengan fokus pada GenAI dan agen AI."
         ]
@@ -2724,7 +2724,7 @@
           "<strong>審査員、主催者、主催者</strong> - 全国規模の AI イノベーション ハカソンの運営を主導し、チームを指導し、複数のトラックにわたるソリューションを評価しました。 <a href=\"https://webmind-innovation-hackathon.devpost.com/\" target=\"_blank\" rel=\"noopener\">イベントを表示</a>します。",
           "<strong>テクニカル トレーナーおよびモデレーター</strong> - 50 名以上の学生を対象とした 6 週間の DSA ブートキャンプの司会を務め、30 名以上の初心者を対象とした 4 週間の Python コースを指導し、集中的な生成 AI ワークショップを実施しました。",
           "<strong>テクニカル スピーカー</strong> - 200 人以上のデータ サイエンス愛好家を対象に、Kaggle から始めてグランドマスター ステータスに向けて進むための 4 つのセッションを実施しました。",
-          "<strong>上位 0.1% のメンター</strong> - Kaggle、AI のキャリア成長、ハッカソン戦略、技術面接の準備に関して 70 回以上の 1 対 1 セッションと 500 時間以上のメンターシップを実施し、95% の成功率が報告されています。 <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">セッションを予約</a>します。",
+          "<strong>上位 0.1% のメンター</strong> - Kaggle、AI のキャリア成長、ハッカソン戦略、技術面接の準備に関して 70 回以上の 1 対 1 セッションと 500 時間以上のメンターシップを実施し、78 人から 5 点満点中 4.9 点の評価を得ています。 <a href=\"https://topmate.io/ibrahim_qasmi\" target=\"_blank\" rel=\"noopener\">セッションを予約</a>します。",
           "<strong>データ サイエンス ボランティア</strong> (2025 年 3 月から 4 月) - 応用データ サイエンス手法を使用した経済機会分析に貢献しました。",
           "<strong>ゲスト スピーカー</strong> - GenAI と AI エージェントに焦点を当てた、2025 年の最新のテクノロジー トレンドに関するセッションを実施しました。"
         ]
