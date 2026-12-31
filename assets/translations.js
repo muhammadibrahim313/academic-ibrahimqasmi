@@ -96,8 +96,8 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
         texts: [
           "Puesto 22.º mundial y 2.º en Pakistán en la competición anual de acertijos de programación.",
           "Llegué a la Ronda 2 en 2024 y a la Ronda 1 en 2025 en el concurso mundial de programación de Meta.",
-          "Puesto 65.º entre más de 500 equipos como parte de Team BeTa Degree, resolviendo tareas avanzadas de algoritmos y optimización.",
-          "Reconocimiento de nivel Bronce como parte de Team BeTa Force en el desafío de programación competitiva de Berkeley.",
+          "Puesto 65.º entre más de 500 equipos como parte de Team BTAJI Crew, resolviendo tareas avanzadas de algoritmos y optimización.",
+          "Reconocimiento de nivel Bronce como parte de Team BEta-Force en el desafío de programación competitiva de Berkeley.",
           "Completé todas las rondas y obtuve certificación en la competición de resolución de acertijos de Harvard."
         ]
       }
@@ -191,7 +191,7 @@ var PORTFOLIO_PAGE_TRANSLATIONS = {
     ],
     "/coding-competitions": [
       { selector: ".intro-note", texts: ["세계적인 코딩 및 학술형 대회에서 거둔 주요 성과입니다."] },
-      { selector: ".achievement-card p", texts: ["연례 프로그래밍 퍼즐 대회에서 세계 22위, 파키스탄 2위를 기록했습니다.", "Meta의 세계 프로그래밍 대회에서 2024년 2라운드, 2025년 1라운드에 진출했습니다.", "Team BeTa Degree의 일원으로 500개 이상 팀 중 65위를 기록하며 고급 알고리즘 및 최적화 문제를 해결했습니다.", "Berkeley 경쟁 프로그래밍 챌린지에서 Team BeTa Force의 일원으로 브론즈 티어를 획득했습니다.", "모든 라운드를 완료하고 Harvard 퍼즐 해결 대회 인증을 획득했습니다."] }
+      { selector: ".achievement-card p", texts: ["연례 프로그래밍 퍼즐 대회에서 세계 22위, 파키스탄 2위를 기록했습니다.", "Meta의 세계 프로그래밍 대회에서 2024년 2라운드, 2025년 1라운드에 진출했습니다.", "Team BTAJI Crew의 일원으로 500개 이상 팀 중 65위를 기록하며 고급 알고리즘 및 최적화 문제를 해결했습니다.", "Berkeley 경쟁 프로그래밍 챌린지에서 Team BEta-Force의 일원으로 브론즈 티어를 획득했습니다.", "모든 라운드를 완료하고 Harvard 퍼즐 해결 대회 인증을 획득했습니다."] }
     ],
     "/hackathons": [
       { selector: ".intro-note", texts: ["50개 이상의 해커톤과 대회에 참가했으며 5개 행사에서 심사위원 또는 운영자로 활동했습니다. 아래는 주요 해커톤과 성과입니다."] },
